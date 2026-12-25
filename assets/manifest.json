@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-fa632d9",
- "commit": "fa632d986b02733ce9dadcc6f93580ebc6a2e2d7",
+ "version": "2026.12.25-a00a650",
+ "commit": "a00a650db56b1bd98364978b349ea2fa1785ddbc",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -400,6 +400,118 @@
    "files": [
     "assets/characters/wizard/wizard.glb"
    ]
+  },
+  "object/chest": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/chest/chest.glb"
+   ]
+  },
+  "object/column": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/column/column.glb"
+   ]
+  },
+  "object/oil": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/oil_barrel/oil_barrel.glb"
+   ]
+  },
+  "object/poison": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/poison_barrel/poison_barrel.glb"
+   ]
+  },
+  "object/sluice": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/sluice/sluice.glb"
+   ]
+  },
+  "object/trap": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/trap/trap.glb"
+   ]
+  },
+  "object/water": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/water_barrel/water_barrel.glb"
+   ]
   }
  },
  "files": {
@@ -682,6 +794,41 @@
    "path": "characters/wizard/wizard.da0415b691f1.glb",
    "bytes": 725068,
    "sha256": "da0415b691f18ee9d178e257653a70ca19859d4958eba87e2dc6bf55c1bef866"
+  },
+  "assets/props/chest/chest.glb": {
+   "path": "props/chest/chest.40e84d866f2e.glb",
+   "bytes": 108744,
+   "sha256": "40e84d866f2e7a24959245c99182a3d5d7a7263f6073cdbab216edd788298651"
+  },
+  "assets/props/column/column.glb": {
+   "path": "props/column/column.50be9a74281e.glb",
+   "bytes": 114888,
+   "sha256": "50be9a74281ec3cc6044c878ec9a32ebdbb4e3b9a5515bb0d5bf0a1d7c37278e"
+  },
+  "assets/props/oil_barrel/oil_barrel.glb": {
+   "path": "props/oil_barrel/oil_barrel.67a370ad7546.glb",
+   "bytes": 122748,
+   "sha256": "67a370ad75461041a17ff74d7f681a64199e0f9eff2ce4dba92324d4851b4783"
+  },
+  "assets/props/poison_barrel/poison_barrel.glb": {
+   "path": "props/poison_barrel/poison_barrel.7e797e54fea2.glb",
+   "bytes": 126432,
+   "sha256": "7e797e54fea2a0dcc8e04d06d173c845f0eacb1c704ee8fd0e12778d427d7f32"
+  },
+  "assets/props/sluice/sluice.glb": {
+   "path": "props/sluice/sluice.141012e0c9cf.glb",
+   "bytes": 114000,
+   "sha256": "141012e0c9cf81f82a944e1a2c72fb49cfbc182264628dfc8dd5342eb5bbc881"
+  },
+  "assets/props/trap/trap.glb": {
+   "path": "props/trap/trap.690a99fef8c5.glb",
+   "bytes": 111328,
+   "sha256": "690a99fef8c5beddeeabfa943650ab63a79078695b0b93fe6294562dc3d1ff1b"
+  },
+  "assets/props/water_barrel/water_barrel.glb": {
+   "path": "props/water_barrel/water_barrel.f47820d90da6.glb",
+   "bytes": 121072,
+   "sha256": "f47820d90da6d3ff7ff16c8b5d6588db2096c60d8d5d28da73e3a84718614e13"
   }
  }
 }
