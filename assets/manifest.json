@@ -1,8 +1,218 @@
 {
  "schema": 1,
- "version": "2026.12.25-de4d128",
- "commit": "de4d128e5db5584cc40e68ba034f7071509710ac",
+ "version": "2026.12.25-f5e5977",
+ "commit": "f5e59770c1984476979310546621e81ac095eb82",
  "assets": {
+  "surface/stone": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/stone_01.png",
+    "assets/materials/dungeon_surfaces/stone_02.png",
+    "assets/materials/dungeon_surfaces/stone_03.png",
+    "assets/materials/dungeon_surfaces/stone_04.png",
+    "assets/materials/dungeon_surfaces/stone_05.png",
+    "assets/materials/dungeon_surfaces/stone_06.png",
+    "assets/materials/dungeon_surfaces/stone_07.png",
+    "assets/materials/dungeon_surfaces/stone_08.png"
+   ]
+  },
+  "surface/wet": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/wet_01.png",
+    "assets/materials/dungeon_surfaces/wet_02.png",
+    "assets/materials/dungeon_surfaces/wet_03.png",
+    "assets/materials/dungeon_surfaces/wet_04.png"
+   ]
+  },
+  "surface/oil": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/oil_01.png",
+    "assets/materials/dungeon_surfaces/oil_02.png",
+    "assets/materials/dungeon_surfaces/oil_03.png",
+    "assets/materials/dungeon_surfaces/oil_04.png"
+   ]
+  },
+  "surface/slick": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/slick_01.png",
+    "assets/materials/dungeon_surfaces/slick_02.png",
+    "assets/materials/dungeon_surfaces/slick_03.png",
+    "assets/materials/dungeon_surfaces/slick_04.png"
+   ]
+  },
+  "surface/ice": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/ice_01.png",
+    "assets/materials/dungeon_surfaces/ice_02.png",
+    "assets/materials/dungeon_surfaces/ice_03.png",
+    "assets/materials/dungeon_surfaces/ice_04.png"
+   ]
+  },
+  "surface/fire": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/fire_01.png",
+    "assets/materials/dungeon_surfaces/fire_02.png",
+    "assets/materials/dungeon_surfaces/fire_03.png",
+    "assets/materials/dungeon_surfaces/fire_04.png"
+   ]
+  },
+  "surface/metal": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/metal_01.png",
+    "assets/materials/dungeon_surfaces/metal_02.png",
+    "assets/materials/dungeon_surfaces/metal_03.png",
+    "assets/materials/dungeon_surfaces/metal_04.png"
+   ]
+  },
+  "surface/pit": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/pit_01.png",
+    "assets/materials/dungeon_surfaces/pit_02.png"
+   ]
+  },
+  "cloud/poison": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "effect",
+   "pixelated": true,
+   "capacity": 24,
+   "rate": 14,
+   "lifetime": [
+    0.6,
+    1.2
+   ],
+   "size": [
+    0.2,
+    0.4
+   ],
+   "speed": [
+    0.2,
+    0.5
+   ],
+   "gravity": 0,
+   "spread": 0.3,
+   "height": 0.2,
+   "colors": [
+    "#ffffff",
+    "#ffffff"
+   ],
+   "blend": "alpha",
+   "files": [
+    "assets/effects/dungeon_clouds/poison.png"
+   ]
+  },
+  "cloud/steam": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "effect",
+   "pixelated": true,
+   "capacity": 24,
+   "rate": 14,
+   "lifetime": [
+    0.6,
+    1.2
+   ],
+   "size": [
+    0.2,
+    0.4
+   ],
+   "speed": [
+    0.2,
+    0.5
+   ],
+   "gravity": 0,
+   "spread": 0.3,
+   "height": 0.2,
+   "colors": [
+    "#ffffff",
+    "#ffffff"
+   ],
+   "blend": "alpha",
+   "files": [
+    "assets/effects/dungeon_clouds/steam.png"
+   ]
+  },
+  "cloud/smoke": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "effect",
+   "pixelated": true,
+   "capacity": 24,
+   "rate": 14,
+   "lifetime": [
+    0.6,
+    1.2
+   ],
+   "size": [
+    0.2,
+    0.4
+   ],
+   "speed": [
+    0.2,
+    0.5
+   ],
+   "gravity": 0,
+   "spread": 0.3,
+   "height": 0.2,
+   "colors": [
+    "#ffffff",
+    "#ffffff"
+   ],
+   "blend": "alpha",
+   "files": [
+    "assets/effects/dungeon_clouds/smoke.png"
+   ]
+  },
+  "cloud/fire": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "effect",
+   "pixelated": true,
+   "capacity": 24,
+   "rate": 14,
+   "lifetime": [
+    0.6,
+    1.2
+   ],
+   "size": [
+    0.2,
+    0.4
+   ],
+   "speed": [
+    0.2,
+    0.5
+   ],
+   "gravity": 0,
+   "spread": 0.3,
+   "height": 0.2,
+   "colors": [
+    "#ffffff",
+    "#ffffff"
+   ],
+   "blend": "add",
+   "files": [
+    "assets/effects/dungeon_clouds/fire.png"
+   ]
+  },
   "unit/ranger": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -144,6 +354,196 @@
   }
  },
  "files": {
+  "assets/materials/dungeon_surfaces/stone_01.png": {
+   "path": "materials/dungeon_surfaces/stone_01.e558aacdabf7.png",
+   "bytes": 66070,
+   "sha256": "e558aacdabf74c4a9cc2fe9601cd4ed7f9cbe14d3b5682b1ed541892f3882f63"
+  },
+  "assets/materials/dungeon_surfaces/stone_02.png": {
+   "path": "materials/dungeon_surfaces/stone_02.596f0c69ac23.png",
+   "bytes": 66070,
+   "sha256": "596f0c69ac238cdcc5bb44a73defb95c1e181c491bca17afa4458a5ca8b658bf"
+  },
+  "assets/materials/dungeon_surfaces/stone_03.png": {
+   "path": "materials/dungeon_surfaces/stone_03.c5dc8c77783f.png",
+   "bytes": 65557,
+   "sha256": "c5dc8c77783f6be8c7ba3cdf614cf3b9779cdbfac769db00eaddb3fea583114a"
+  },
+  "assets/materials/dungeon_surfaces/stone_04.png": {
+   "path": "materials/dungeon_surfaces/stone_04.10a752ca9dc8.png",
+   "bytes": 66747,
+   "sha256": "10a752ca9dc88e08510c5c2d83a44e98a150bb134c905888de484a4a6cbeedbb"
+  },
+  "assets/materials/dungeon_surfaces/stone_05.png": {
+   "path": "materials/dungeon_surfaces/stone_05.767c048ec035.png",
+   "bytes": 66398,
+   "sha256": "767c048ec03543b088ac3e34a57e1bada16b362b4bb41c7d517d5e5d088c9c0e"
+  },
+  "assets/materials/dungeon_surfaces/stone_06.png": {
+   "path": "materials/dungeon_surfaces/stone_06.3bc1ae99b9d5.png",
+   "bytes": 66489,
+   "sha256": "3bc1ae99b9d597a40cd38b9227cef3d36fb5e60fb951e842681c64e08238de40"
+  },
+  "assets/materials/dungeon_surfaces/stone_07.png": {
+   "path": "materials/dungeon_surfaces/stone_07.803fd2b25f09.png",
+   "bytes": 68315,
+   "sha256": "803fd2b25f09de35f3a68475c7b242566cdbc8d67ef36c9e8075545d1bb72946"
+  },
+  "assets/materials/dungeon_surfaces/stone_08.png": {
+   "path": "materials/dungeon_surfaces/stone_08.ef50e50f208a.png",
+   "bytes": 65141,
+   "sha256": "ef50e50f208a5eb4ea9f8dc313febb10de12e06c1c44f7a1bf4461aff9bdf32c"
+  },
+  "assets/materials/dungeon_surfaces/wet_01.png": {
+   "path": "materials/dungeon_surfaces/wet_01.f2044965f0be.png",
+   "bytes": 72941,
+   "sha256": "f2044965f0bee3c6ba54e1d2c87978451592c4dee354118db48238cb2d3a7107"
+  },
+  "assets/materials/dungeon_surfaces/wet_02.png": {
+   "path": "materials/dungeon_surfaces/wet_02.f413c7e6efe2.png",
+   "bytes": 70159,
+   "sha256": "f413c7e6efe24b77d6d239d4a312c370d18a65bcb2c28d00e2f4620f63c5cdab"
+  },
+  "assets/materials/dungeon_surfaces/wet_03.png": {
+   "path": "materials/dungeon_surfaces/wet_03.bc73956dd26b.png",
+   "bytes": 65663,
+   "sha256": "bc73956dd26b0877ea7049316e99e72a140b7bba68271ca352b791019697b6f7"
+  },
+  "assets/materials/dungeon_surfaces/wet_04.png": {
+   "path": "materials/dungeon_surfaces/wet_04.91b70bece445.png",
+   "bytes": 72009,
+   "sha256": "91b70bece44511384c8affbecffa4dc14b5d2447e6a0cb2cdc0beed638518f97"
+  },
+  "assets/materials/dungeon_surfaces/oil_01.png": {
+   "path": "materials/dungeon_surfaces/oil_01.48f47c009214.png",
+   "bytes": 36068,
+   "sha256": "48f47c0092149bfcfa2748f3b74055f575688ff93d8d9639bcbf0448ebd4de13"
+  },
+  "assets/materials/dungeon_surfaces/oil_02.png": {
+   "path": "materials/dungeon_surfaces/oil_02.23f4a6eb45ac.png",
+   "bytes": 34056,
+   "sha256": "23f4a6eb45ac93a8a64d8bdb9f11f3332c158b7c63d8a66efca9dce95b71aa1e"
+  },
+  "assets/materials/dungeon_surfaces/oil_03.png": {
+   "path": "materials/dungeon_surfaces/oil_03.27029923391b.png",
+   "bytes": 33973,
+   "sha256": "27029923391bc2820bb5f5205c704850c548276551bd0cd0c33e9314fefd3c21"
+  },
+  "assets/materials/dungeon_surfaces/oil_04.png": {
+   "path": "materials/dungeon_surfaces/oil_04.78164c437d7b.png",
+   "bytes": 31662,
+   "sha256": "78164c437d7bdec76179b8f15def9270f387216aaf4ce57d69090adf0e1e7440"
+  },
+  "assets/materials/dungeon_surfaces/slick_01.png": {
+   "path": "materials/dungeon_surfaces/slick_01.9c8c4ffee40f.png",
+   "bytes": 86687,
+   "sha256": "9c8c4ffee40ff4a4ed1c90f81c8c0f84bdbcf5c07ff717365cfcf3ca5e1646f1"
+  },
+  "assets/materials/dungeon_surfaces/slick_02.png": {
+   "path": "materials/dungeon_surfaces/slick_02.0ca00f7fba59.png",
+   "bytes": 87372,
+   "sha256": "0ca00f7fba5965ac816308b3bc6347817b1303b49f2786173013ab8023082aa1"
+  },
+  "assets/materials/dungeon_surfaces/slick_03.png": {
+   "path": "materials/dungeon_surfaces/slick_03.53e25b28542f.png",
+   "bytes": 86414,
+   "sha256": "53e25b28542fada63d6ebd5b1b2707cf9f1da6df23bc4d9e872f730cd1c416d4"
+  },
+  "assets/materials/dungeon_surfaces/slick_04.png": {
+   "path": "materials/dungeon_surfaces/slick_04.bc1be08b1fdc.png",
+   "bytes": 85416,
+   "sha256": "bc1be08b1fdc62dde44a83806d1fa3b6b8c7e367f4001a72a232a638c7e1fce6"
+  },
+  "assets/materials/dungeon_surfaces/ice_01.png": {
+   "path": "materials/dungeon_surfaces/ice_01.d91a86a346e8.png",
+   "bytes": 80782,
+   "sha256": "d91a86a346e86bb4baf67c7f997c6757d67755b605b74c3f3edb45a78a02accc"
+  },
+  "assets/materials/dungeon_surfaces/ice_02.png": {
+   "path": "materials/dungeon_surfaces/ice_02.c8b0ddd8c7e6.png",
+   "bytes": 78364,
+   "sha256": "c8b0ddd8c7e6a92817636f2a6750d00ce233d1fe3b72f5f9d471de2d3924a5c8"
+  },
+  "assets/materials/dungeon_surfaces/ice_03.png": {
+   "path": "materials/dungeon_surfaces/ice_03.2cde1a511bc6.png",
+   "bytes": 76663,
+   "sha256": "2cde1a511bc64ac2cc66318c01a73fffae4af81a5d2f5148629b4d7524d32a6c"
+  },
+  "assets/materials/dungeon_surfaces/ice_04.png": {
+   "path": "materials/dungeon_surfaces/ice_04.a158c95dfd5d.png",
+   "bytes": 80095,
+   "sha256": "a158c95dfd5da98307a2258ed787c49b3c04191601fbb7e09c6d3954580f7337"
+  },
+  "assets/materials/dungeon_surfaces/fire_01.png": {
+   "path": "materials/dungeon_surfaces/fire_01.3ee2d26d6ae3.png",
+   "bytes": 77036,
+   "sha256": "3ee2d26d6ae3f74f9dddf7d5906b34c622b333948a09e489cac32e47837b603e"
+  },
+  "assets/materials/dungeon_surfaces/fire_02.png": {
+   "path": "materials/dungeon_surfaces/fire_02.e6277f37e163.png",
+   "bytes": 77287,
+   "sha256": "e6277f37e163f3ab36e6f8db759f6b667568505a0f0969b96ce0975e1b7adc33"
+  },
+  "assets/materials/dungeon_surfaces/fire_03.png": {
+   "path": "materials/dungeon_surfaces/fire_03.9d5490a1ce2f.png",
+   "bytes": 80003,
+   "sha256": "9d5490a1ce2ffb4444f3f2bd86adccdc78be7f75a0367ab9177f51191f2044f2"
+  },
+  "assets/materials/dungeon_surfaces/fire_04.png": {
+   "path": "materials/dungeon_surfaces/fire_04.70ec917606e6.png",
+   "bytes": 78525,
+   "sha256": "70ec917606e60378d86e2a8034cb0930a7ccf6730026c408244876b34c1095f1"
+  },
+  "assets/materials/dungeon_surfaces/metal_01.png": {
+   "path": "materials/dungeon_surfaces/metal_01.84fab77acfc0.png",
+   "bytes": 50537,
+   "sha256": "84fab77acfc0543fb3b8eda5226d949e7e5129e5c072be972a269d27a8bcdd56"
+  },
+  "assets/materials/dungeon_surfaces/metal_02.png": {
+   "path": "materials/dungeon_surfaces/metal_02.658c2eeaafcd.png",
+   "bytes": 50797,
+   "sha256": "658c2eeaafcdd44908f8ffc17fc38cf24d6e54114688597747e664365bb2a502"
+  },
+  "assets/materials/dungeon_surfaces/metal_03.png": {
+   "path": "materials/dungeon_surfaces/metal_03.73927f93d713.png",
+   "bytes": 50579,
+   "sha256": "73927f93d713d26e28c84c95441d98535f37cd0635be40bdfeb728d668a77943"
+  },
+  "assets/materials/dungeon_surfaces/metal_04.png": {
+   "path": "materials/dungeon_surfaces/metal_04.5dbb97ea0bb4.png",
+   "bytes": 50520,
+   "sha256": "5dbb97ea0bb4637876fde9379f999b4b1355364926fac7564e53779fa8006131"
+  },
+  "assets/materials/dungeon_surfaces/pit_01.png": {
+   "path": "materials/dungeon_surfaces/pit_01.856cc2d4d340.png",
+   "bytes": 55560,
+   "sha256": "856cc2d4d340caddeace48b03f8ecbb1879c22855147f5181386da7ea12aa76d"
+  },
+  "assets/materials/dungeon_surfaces/pit_02.png": {
+   "path": "materials/dungeon_surfaces/pit_02.b3cf8602e73d.png",
+   "bytes": 36888,
+   "sha256": "b3cf8602e73dd634dddadcbf3013910a457e93d3cc1628f3cda94f38d0b035c8"
+  },
+  "assets/effects/dungeon_clouds/poison.png": {
+   "path": "effects/dungeon_clouds/poison.f0a2fae85894.png",
+   "bytes": 13988,
+   "sha256": "f0a2fae85894500f38fe5f62630ec6f27d1478253728d784c51ef16ef42596a8"
+  },
+  "assets/effects/dungeon_clouds/steam.png": {
+   "path": "effects/dungeon_clouds/steam.b1c0e4cf74a4.png",
+   "bytes": 13281,
+   "sha256": "b1c0e4cf74a432eebca4577a69788050ba6e7c069e2d6d8c7109d8bb2c189c43"
+  },
+  "assets/effects/dungeon_clouds/smoke.png": {
+   "path": "effects/dungeon_clouds/smoke.90a7c3453094.png",
+   "bytes": 14661,
+   "sha256": "90a7c3453094eab178e3f9e8c938e9554f322cb777b4674ee609044726864c41"
+  },
+  "assets/effects/dungeon_clouds/fire.png": {
+   "path": "effects/dungeon_clouds/fire.e78652d168d4.png",
+   "bytes": 7616,
+   "sha256": "e78652d168d4ca65ca8721299cce2d246e87752709d972685318c4e3011f0722"
+  },
   "assets/characters/ranger/ranger.glb": {
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
    "bytes": 806692,
