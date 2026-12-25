@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-f0962d5",
- "commit": "f0962d5aa258e0ea47e291049d1c17a7e24e86af",
+ "version": "2026.12.25-b15d31c",
+ "commit": "b15d31cf3f371b7867ccd86a4af07beadbfba872",
  "assets": {
   "unit/warrior": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
