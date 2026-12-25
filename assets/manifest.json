@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-b15d31c",
- "commit": "b15d31cf3f371b7867ccd86a4af07beadbfba872",
+ "version": "2026.12.25-f8c42a6",
+ "commit": "f8c42a644f7f9b7dee49deba8d32b69b48fc6e71",
  "assets": {
   "unit/warrior": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -84,9 +84,9 @@
    "sha256": "7063e5dbefb1f6e6c4463f2ff8887f1a5e1bb07e359b4067f9749f7d1751456d"
   },
   "assets/characters/wizard/wizard.glb": {
-   "path": "characters/wizard/wizard.b1d3413d4010.glb",
-   "bytes": 584368,
-   "sha256": "b1d3413d4010969c04b820497163a99426b25a337bbbd989d9cd852ad3f3fdb5"
+   "path": "characters/wizard/wizard.da0415b691f1.glb",
+   "bytes": 725068,
+   "sha256": "da0415b691f18ee9d178e257653a70ca19859d4958eba87e2dc6bf55c1bef866"
   }
  }
 }
