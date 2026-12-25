@@ -1,8 +1,41 @@
 {
  "schema": 1,
- "version": "2026.12.25-f8c42a6",
- "commit": "f8c42a644f7f9b7dee49deba8d32b69b48fc6e71",
+ "version": "2026.12.25-40eb36a",
+ "commit": "40eb36ab6ccec001358a26628b6da786614c6561",
  "assets": {
+  "unit/ranger": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "ranged_attack": {
+     "clip": "ranged_attack",
+     "release_fraction": 0.6
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/characters/ranger/ranger.glb"
+   ]
+  },
   "unit/warrior": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -78,6 +111,11 @@
   }
  },
  "files": {
+  "assets/characters/ranger/ranger.glb": {
+   "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
+   "bytes": 806692,
+   "sha256": "e5746bb8a0c2d5d375f4383b46defb5bb0f10c4682397fc858585609eca62a89"
+  },
   "assets/characters/warrior/warrior.glb": {
    "path": "characters/warrior/warrior.7063e5dbefb1.glb",
    "bytes": 724936,
