@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-80d8042",
- "commit": "80d80423b3226eb31124a70c43fcd6049fdd2d85",
+ "version": "2026.12.25-9de714e",
+ "commit": "9de714e649b01c59f833adc297bbbc5d9f572232",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -401,6 +401,105 @@
     "assets/characters/wizard/wizard.glb"
    ]
   },
+  "unit/archer": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "ranged_attack": {
+     "clip": "ranged_attack",
+     "release_fraction": 0.63
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/enemies/archer/archer.glb"
+   ]
+  },
+  "unit/cinder": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "cast": {
+     "clip": "cast",
+     "release_fraction": 0.56
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/enemies/cinder/cinder.glb"
+   ]
+  },
+  "unit/drowned": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "cast": {
+     "clip": "cast",
+     "release_fraction": 0.58
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/enemies/drowned/drowned.glb"
+   ]
+  },
   "unit/guard": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -435,6 +534,72 @@
    },
    "files": [
     "assets/enemies/guard/guard.glb"
+   ]
+  },
+  "unit/spore": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "cast": {
+     "clip": "cast",
+     "release_fraction": 0.58
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/enemies/spore/spore.glb"
+   ]
+  },
+  "unit/vault_keeper": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "melee_attack": {
+     "clip": "melee_attack",
+     "impact_fraction": 0.55
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/enemies/vault_keeper/vault_keeper.glb"
    ]
   },
   "object/chest": {
@@ -831,10 +996,35 @@
    "bytes": 725068,
    "sha256": "da0415b691f18ee9d178e257653a70ca19859d4958eba87e2dc6bf55c1bef866"
   },
+  "assets/enemies/archer/archer.glb": {
+   "path": "enemies/archer/archer.871f3cf608d0.glb",
+   "bytes": 653576,
+   "sha256": "871f3cf608d03a43105247f35f4bd8b8c1e3ba257f8aac606f728177d7679f7a"
+  },
+  "assets/enemies/cinder/cinder.glb": {
+   "path": "enemies/cinder/cinder.f76d6522db67.glb",
+   "bytes": 505076,
+   "sha256": "f76d6522db6710035a9cca37c50683b89f9ffdcb376adbf95ba8828167b08649"
+  },
+  "assets/enemies/drowned/drowned.glb": {
+   "path": "enemies/drowned/drowned.da719591c737.glb",
+   "bytes": 610036,
+   "sha256": "da719591c73725db0e83c77b26dfed9d9d0b59df1092c58fc50c50c1e5c45306"
+  },
   "assets/enemies/guard/guard.glb": {
-   "path": "enemies/guard/guard.43e8f8404d46.glb",
-   "bytes": 712416,
-   "sha256": "43e8f8404d46adbe33b291aeabe4da516365f17899119c132d85fb998da84140"
+   "path": "enemies/guard/guard.3e19d6efea5d.glb",
+   "bytes": 706888,
+   "sha256": "3e19d6efea5d385b8d883de4d22fbb5b6f919bc601e3845d06acd4699be2ba26"
+  },
+  "assets/enemies/spore/spore.glb": {
+   "path": "enemies/spore/spore.156f4cb56859.glb",
+   "bytes": 584028,
+   "sha256": "156f4cb568595126905f4ed38194e9f4b91c8a4f9e4437c1ff137def6d85d6d9"
+  },
+  "assets/enemies/vault_keeper/vault_keeper.glb": {
+   "path": "enemies/vault_keeper/vault_keeper.89e4a58e0601.glb",
+   "bytes": 593164,
+   "sha256": "89e4a58e0601175c8da25e8365ef19f5a95026f7dcdce61747cdb0157ab023ef"
   },
   "assets/props/chest/chest.glb": {
    "path": "props/chest/chest.40e84d866f2e.glb",
