@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-f5e5977",
- "commit": "f5e59770c1984476979310546621e81ac095eb82",
+ "version": "2026.12.25-fa632d9",
+ "commit": "fa632d986b02733ce9dadcc6f93580ebc6a2e2d7",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -211,6 +211,55 @@
    "blend": "add",
    "files": [
     "assets/effects/dungeon_clouds/fire.png"
+   ]
+  },
+  "surface/memory": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/memory_01.png",
+    "assets/materials/dungeon_surfaces/memory_02.png",
+    "assets/materials/dungeon_surfaces/memory_03.png",
+    "assets/materials/dungeon_surfaces/memory_04.png"
+   ]
+  },
+  "surface/wall": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/wall_01.png",
+    "assets/materials/dungeon_surfaces/wall_02.png",
+    "assets/materials/dungeon_surfaces/wall_03.png",
+    "assets/materials/dungeon_surfaces/wall_04.png"
+   ]
+  },
+  "surface/cap": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/cap_01.png",
+    "assets/materials/dungeon_surfaces/cap_02.png",
+    "assets/materials/dungeon_surfaces/cap_03.png",
+    "assets/materials/dungeon_surfaces/cap_04.png"
+   ]
+  },
+  "surface/door": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/door_01.png"
+   ]
+  },
+  "surface/threshold": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/threshold_01.png"
    ]
   },
   "unit/ranger": {
@@ -543,6 +592,76 @@
    "path": "effects/dungeon_clouds/fire.e78652d168d4.png",
    "bytes": 7616,
    "sha256": "e78652d168d4ca65ca8721299cce2d246e87752709d972685318c4e3011f0722"
+  },
+  "assets/materials/dungeon_surfaces/memory_01.png": {
+   "path": "materials/dungeon_surfaces/memory_01.926ffda85be1.png",
+   "bytes": 48030,
+   "sha256": "926ffda85be1395c8f9990f947e64a74cccb5559f221a8fb147127610da6bf02"
+  },
+  "assets/materials/dungeon_surfaces/memory_02.png": {
+   "path": "materials/dungeon_surfaces/memory_02.40ccb8625987.png",
+   "bytes": 46781,
+   "sha256": "40ccb8625987ec9e67b45e67f8dd1cef4a2ffd847aa3a83c8657ac8e8e6f774a"
+  },
+  "assets/materials/dungeon_surfaces/memory_03.png": {
+   "path": "materials/dungeon_surfaces/memory_03.8d1eae5e89fd.png",
+   "bytes": 47804,
+   "sha256": "8d1eae5e89fdfa34f628dd431b484c551577a06b89856f0761029f1114eff7c4"
+  },
+  "assets/materials/dungeon_surfaces/memory_04.png": {
+   "path": "materials/dungeon_surfaces/memory_04.7dd44ecddc33.png",
+   "bytes": 47297,
+   "sha256": "7dd44ecddc3360330ffe1da148aa36e1e616766ac84db0ca5f6c20e4002c8df2"
+  },
+  "assets/materials/dungeon_surfaces/wall_01.png": {
+   "path": "materials/dungeon_surfaces/wall_01.b91864d65f09.png",
+   "bytes": 65291,
+   "sha256": "b91864d65f0920ca6adff4595e7663e087aafadb03f966704a55fdbbc354dea7"
+  },
+  "assets/materials/dungeon_surfaces/wall_02.png": {
+   "path": "materials/dungeon_surfaces/wall_02.38534f8d0b79.png",
+   "bytes": 63313,
+   "sha256": "38534f8d0b79638689b13c8273cf2b834691914ffe92e051c3a740943e23d426"
+  },
+  "assets/materials/dungeon_surfaces/wall_03.png": {
+   "path": "materials/dungeon_surfaces/wall_03.b9e5a5f94676.png",
+   "bytes": 65689,
+   "sha256": "b9e5a5f94676d841fda99fb70d81b272ea6eb5d895afc649a979eaeafba03b66"
+  },
+  "assets/materials/dungeon_surfaces/wall_04.png": {
+   "path": "materials/dungeon_surfaces/wall_04.b6fd71ea85d6.png",
+   "bytes": 64762,
+   "sha256": "b6fd71ea85d619c4cda0ea416d28ba141b46b737494647633febfc24522c33c4"
+  },
+  "assets/materials/dungeon_surfaces/cap_01.png": {
+   "path": "materials/dungeon_surfaces/cap_01.66e58917ee7a.png",
+   "bytes": 62913,
+   "sha256": "66e58917ee7ae6b969ccc6b97c7c285e936f5e0286140d49f3584799d8958a22"
+  },
+  "assets/materials/dungeon_surfaces/cap_02.png": {
+   "path": "materials/dungeon_surfaces/cap_02.171cdbeee173.png",
+   "bytes": 64344,
+   "sha256": "171cdbeee1736e526f864112fe5e91e80c55aea61dc59dfd740057b0a1a79ac8"
+  },
+  "assets/materials/dungeon_surfaces/cap_03.png": {
+   "path": "materials/dungeon_surfaces/cap_03.51129722a519.png",
+   "bytes": 62914,
+   "sha256": "51129722a519d5aeb01b4f0e8f7fbfabc7f0b84c7a7ce5f600dec36006b97363"
+  },
+  "assets/materials/dungeon_surfaces/cap_04.png": {
+   "path": "materials/dungeon_surfaces/cap_04.c2139fd224f2.png",
+   "bytes": 64873,
+   "sha256": "c2139fd224f26ca1816f070791542df2f2af22e1812af9e437b7469409249967"
+  },
+  "assets/materials/dungeon_surfaces/door_01.png": {
+   "path": "materials/dungeon_surfaces/door_01.8d607a194428.png",
+   "bytes": 38401,
+   "sha256": "8d607a194428e6aa930e245606d37bacf63dd4ca499f4461c7ae05f4017506b3"
+  },
+  "assets/materials/dungeon_surfaces/threshold_01.png": {
+   "path": "materials/dungeon_surfaces/threshold_01.9371c49179f6.png",
+   "bytes": 62268,
+   "sha256": "9371c49179f6c00e8345515b4ae7a0b27887f0b2d66192431a32ca6772cd83d4"
   },
   "assets/characters/ranger/ranger.glb": {
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
