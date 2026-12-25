@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-a00a650",
- "commit": "a00a650db56b1bd98364978b349ea2fa1785ddbc",
+ "version": "2026.12.25-80d8042",
+ "commit": "80d80423b3226eb31124a70c43fcd6049fdd2d85",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -401,6 +401,42 @@
     "assets/characters/wizard/wizard.glb"
    ]
   },
+  "unit/guard": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "melee_attack": {
+     "clip": "melee_attack",
+     "impact_fraction": 0.55
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    },
+    "block": {
+     "clip": "block"
+    }
+   },
+   "files": [
+    "assets/enemies/guard/guard.glb"
+   ]
+  },
   "object/chest": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -794,6 +830,11 @@
    "path": "characters/wizard/wizard.da0415b691f1.glb",
    "bytes": 725068,
    "sha256": "da0415b691f18ee9d178e257653a70ca19859d4958eba87e2dc6bf55c1bef866"
+  },
+  "assets/enemies/guard/guard.glb": {
+   "path": "enemies/guard/guard.43e8f8404d46.glb",
+   "bytes": 712416,
+   "sha256": "43e8f8404d46adbe33b291aeabe4da516365f17899119c132d85fb998da84140"
   },
   "assets/props/chest/chest.glb": {
    "path": "props/chest/chest.40e84d866f2e.glb",
