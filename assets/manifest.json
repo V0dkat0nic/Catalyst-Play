@@ -1,7 +1,92 @@
 {
  "schema": 1,
- "version": "2026.12.25-bf502c3",
- "commit": "bf502c3178f26135f5b3783a29244ef1e86092f5",
- "assets": {},
- "files": {}
+ "version": "2026.12.25-f0962d5",
+ "commit": "f0962d5aa258e0ea47e291049d1c17a7e24e86af",
+ "assets": {
+  "unit/warrior": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "melee_attack": {
+     "clip": "melee_attack",
+     "impact_fraction": 0.55
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    },
+    "block": {
+     "clip": "block"
+    },
+    "riposte": {
+     "clip": "riposte",
+     "impact_fraction": 0.5
+    }
+   },
+   "files": [
+    "assets/characters/warrior/warrior.glb"
+   ]
+  },
+  "unit/wizard": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "cast": {
+     "clip": "cast",
+     "release_fraction": 0.5
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/characters/wizard/wizard.glb"
+   ]
+  }
+ },
+ "files": {
+  "assets/characters/warrior/warrior.glb": {
+   "path": "characters/warrior/warrior.7063e5dbefb1.glb",
+   "bytes": 724936,
+   "sha256": "7063e5dbefb1f6e6c4463f2ff8887f1a5e1bb07e359b4067f9749f7d1751456d"
+  },
+  "assets/characters/wizard/wizard.glb": {
+   "path": "characters/wizard/wizard.b1d3413d4010.glb",
+   "bytes": 584368,
+   "sha256": "b1d3413d4010969c04b820497163a99426b25a337bbbd989d9cd852ad3f3fdb5"
+  }
+ }
 }
