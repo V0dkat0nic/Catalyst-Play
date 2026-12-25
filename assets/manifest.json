@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-40eb36a",
- "commit": "40eb36ab6ccec001358a26628b6da786614c6561",
+ "version": "2026.12.25-de4d128",
+ "commit": "de4d128e5db5584cc40e68ba034f7071509710ac",
  "assets": {
   "unit/ranger": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -34,6 +34,39 @@
    },
    "files": [
     "assets/characters/ranger/ranger.glb"
+   ]
+  },
+  "unit/rogue": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {
+    "idle": {
+     "clip": "idle"
+    },
+    "walk": {
+     "clip": "walk"
+    },
+    "melee_attack": {
+     "clip": "melee_attack",
+     "impact_fraction": 0.4
+    },
+    "hit": {
+     "clip": "hit"
+    },
+    "death": {
+     "clip": "death"
+    }
+   },
+   "files": [
+    "assets/characters/rogue/rogue.glb"
    ]
   },
   "unit/warrior": {
@@ -115,6 +148,11 @@
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
    "bytes": 806692,
    "sha256": "e5746bb8a0c2d5d375f4383b46defb5bb0f10c4682397fc858585609eca62a89"
+  },
+  "assets/characters/rogue/rogue.glb": {
+   "path": "characters/rogue/rogue.c7254ecb3c92.glb",
+   "bytes": 753860,
+   "sha256": "c7254ecb3c92e611fe48e37b08264911b9e0881c7e29411a68fb21c562b76f3d"
   },
   "assets/characters/warrior/warrior.glb": {
    "path": "characters/warrior/warrior.7063e5dbefb1.glb",
