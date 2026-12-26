@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-b767e6e",
- "commit": "b767e6ebfad1c70d171e8ece9cea044ae2f59d23",
+ "version": "2026.12.26-205623e",
+ "commit": "205623e785b2dd049957d3648625108a68ce8c1c",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -1261,6 +1261,29 @@
      "clip": "melee_attack",
      "impact_fraction": 0.4
     },
+    "backstab": {
+     "clip": "backstab",
+     "impact_fraction": 0.53
+    },
+    "throw_oil": {
+     "clip": "throw_oil",
+     "impact_fraction": 0.55,
+     "release_fraction": 0.55
+    },
+    "venom_flask": {
+     "clip": "throw_oil",
+     "impact_fraction": 0.55,
+     "release_fraction": 0.55
+    },
+    "poison": {
+     "clip": "poison",
+     "impact_fraction": 0.58,
+     "release_fraction": 0.58
+    },
+    "sneak": {
+     "clip": "sneak",
+     "impact_fraction": 0.59
+    },
     "hit": {
      "clip": "hit"
     },
@@ -2455,9 +2478,9 @@
    "sha256": "e5746bb8a0c2d5d375f4383b46defb5bb0f10c4682397fc858585609eca62a89"
   },
   "assets/characters/rogue/rogue.glb": {
-   "path": "characters/rogue/rogue.c7254ecb3c92.glb",
-   "bytes": 753860,
-   "sha256": "c7254ecb3c92e611fe48e37b08264911b9e0881c7e29411a68fb21c562b76f3d"
+   "path": "characters/rogue/rogue.97b47675807d.glb",
+   "bytes": 826708,
+   "sha256": "97b47675807d2bf39d2a334f7b3989c18aefdde8f0821f964de838e6e807622b"
   },
   "assets/characters/warrior/warrior.glb": {
    "path": "characters/warrior/warrior.62e8043b672d.glb",
