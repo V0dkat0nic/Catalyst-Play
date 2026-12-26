@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-b359eca",
- "commit": "b359ecad245fb552fc610dbb3a55c38a68ce0d1a",
+ "version": "2026.12.26-01b4ddc",
+ "commit": "01b4ddc3c43a86039fbeb054218a69de69f71f34",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -1397,6 +1397,40 @@
     },
     "death": {
      "clip": "death"
+    },
+    "fireball": {
+     "clip": "fireball",
+     "impact_fraction": 0.548,
+     "release_fraction": 0.548
+    },
+    "lightning": {
+     "clip": "lightning",
+     "impact_fraction": 0.591,
+     "release_fraction": 0.591
+    },
+    "frost": {
+     "clip": "frost",
+     "impact_fraction": 0.5,
+     "release_fraction": 0.5
+    },
+    "teleport": {
+     "clip": "teleport",
+     "impact_fraction": 0.476
+    },
+    "bolt": {
+     "clip": "bolt",
+     "impact_fraction": 0.407,
+     "release_fraction": 0.407
+    },
+    "rain": {
+     "clip": "rain",
+     "impact_fraction": 0.644,
+     "release_fraction": 0.644
+    },
+    "gust": {
+     "clip": "gust",
+     "impact_fraction": 0.436,
+     "release_fraction": 0.436
     }
    },
    "files": [
@@ -2511,9 +2545,9 @@
    "sha256": "62e8043b672d155e0db6ef1770497e36e66a77c31f1acea6370c9f4c423e3a30"
   },
   "assets/characters/wizard/wizard.glb": {
-   "path": "characters/wizard/wizard.da0415b691f1.glb",
-   "bytes": 725068,
-   "sha256": "da0415b691f18ee9d178e257653a70ca19859d4958eba87e2dc6bf55c1bef866"
+   "path": "characters/wizard/wizard.813ec82c41f3.glb",
+   "bytes": 877428,
+   "sha256": "813ec82c41f3502d60f455b0676329f4c9d016a07290dc4ef22703ec01afe69b"
   },
   "assets/enemies/archer/archer.glb": {
    "path": "enemies/archer/archer.871f3cf608d0.glb",
