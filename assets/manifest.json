@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-6c2a1fc",
- "commit": "6c2a1fc9b8d877068d4c9850e69ed9720fe923e6",
+ "version": "2026.12.26-bb4a58a",
+ "commit": "bb4a58a3fd42c08335d5f8cabb892b295838c576",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -867,6 +867,17 @@
    "type": "icon",
    "files": [
     "assets/icons/delay.png"
+   ]
+  },
+  "surface/shards": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "texture",
+   "pixelated": true,
+   "files": [
+    "assets/materials/dungeon_surfaces/shards_01.png",
+    "assets/materials/dungeon_surfaces/shards_02.png",
+    "assets/materials/dungeon_surfaces/shards_03.png",
+    "assets/materials/dungeon_surfaces/shards_04.png"
    ]
   },
   "unit/ranger": {
@@ -1802,6 +1813,26 @@
    "path": "icons/delay.34efdb60a080.png",
    "bytes": 318,
    "sha256": "34efdb60a080df2ab37c2cd7ff7d7fb97de58481b08445cbfe1d10c39df9c6be"
+  },
+  "assets/materials/dungeon_surfaces/shards_01.png": {
+   "path": "materials/dungeon_surfaces/shards_01.51d911f3ed28.png",
+   "bytes": 68264,
+   "sha256": "51d911f3ed28cbb5449612ec623149d24db7e3266d189bfdac9e73fe1079f261"
+  },
+  "assets/materials/dungeon_surfaces/shards_02.png": {
+   "path": "materials/dungeon_surfaces/shards_02.3297739054a4.png",
+   "bytes": 72232,
+   "sha256": "3297739054a438781bf88d9b089cc2b4a8a2c2977bdba8d4a101b2a5a83c2150"
+  },
+  "assets/materials/dungeon_surfaces/shards_03.png": {
+   "path": "materials/dungeon_surfaces/shards_03.c982e8fc5269.png",
+   "bytes": 70052,
+   "sha256": "c982e8fc52694e4b9db8634b7d7e1744cc371a35d890639eba7442d1f4f1cc8f"
+  },
+  "assets/materials/dungeon_surfaces/shards_04.png": {
+   "path": "materials/dungeon_surfaces/shards_04.b3d722aea02f.png",
+   "bytes": 66345,
+   "sha256": "b3d722aea02fa71f316c525112c1f7c9477dd6ec117ed3af93ec5531b8c6cbe3"
   },
   "assets/characters/ranger/ranger.glb": {
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
