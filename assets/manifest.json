@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-a579fc9",
- "commit": "a579fc9ae40385b66ca71bf3776e6017c777d619",
+ "version": "2026.12.26-def2d28",
+ "commit": "def2d2812bf8f35e73e5492df13db3935e24f22d",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -1437,6 +1437,118 @@
     "assets/characters/wizard/wizard.glb"
    ]
   },
+  "object/arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/arrow/arrow.glb"
+   ]
+  },
+  "object/fire_arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/fire_arrow/fire_arrow.glb"
+   ]
+  },
+  "object/frost_arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/frost_arrow/frost_arrow.glb"
+   ]
+  },
+  "object/frost_shard": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/frost_shard/frost_shard.glb"
+   ]
+  },
+  "object/ice_crystal": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/ice_crystal/ice_crystal.glb"
+   ]
+  },
+  "object/oil_flask": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/oil_flask/oil_flask.glb"
+   ]
+  },
+  "object/venom_flask": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/effects/projectiles/venom_flask/venom_flask.glb"
+   ]
+  },
   "unit/archer": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -2548,6 +2660,41 @@
    "path": "characters/wizard/wizard.813ec82c41f3.glb",
    "bytes": 877428,
    "sha256": "813ec82c41f3502d60f455b0676329f4c9d016a07290dc4ef22703ec01afe69b"
+  },
+  "assets/effects/projectiles/arrow/arrow.glb": {
+   "path": "effects/projectiles/arrow/arrow.511da1ab0656.glb",
+   "bytes": 7380,
+   "sha256": "511da1ab06568255edac115a3ab6a62146a59a714455be7818b5bd1811fc1cd0"
+  },
+  "assets/effects/projectiles/fire_arrow/fire_arrow.glb": {
+   "path": "effects/projectiles/fire_arrow/fire_arrow.f17dd8f85129.glb",
+   "bytes": 9912,
+   "sha256": "f17dd8f85129c340ad697428f26129e4c02aa17a93fe9fe713a18418aa1f03eb"
+  },
+  "assets/effects/projectiles/frost_arrow/frost_arrow.glb": {
+   "path": "effects/projectiles/frost_arrow/frost_arrow.9bdd320f9eac.glb",
+   "bytes": 9888,
+   "sha256": "9bdd320f9eac048ba0619dbf7cc9510c32b3c9f8c52fbb56bd2cbe1105b4d425"
+  },
+  "assets/effects/projectiles/frost_shard/frost_shard.glb": {
+   "path": "effects/projectiles/frost_shard/frost_shard.4fd18ee60c6a.glb",
+   "bytes": 6116,
+   "sha256": "4fd18ee60c6a623b947c2e5564e7de9255068fcd01900e9908ecbd3eada469c6"
+  },
+  "assets/effects/projectiles/ice_crystal/ice_crystal.glb": {
+   "path": "effects/projectiles/ice_crystal/ice_crystal.fc1bfca452dc.glb",
+   "bytes": 5088,
+   "sha256": "fc1bfca452dc7f4af506155db27b2c3da3f026cb99f581376201e849b7141451"
+  },
+  "assets/effects/projectiles/oil_flask/oil_flask.glb": {
+   "path": "effects/projectiles/oil_flask/oil_flask.887ce1bae83a.glb",
+   "bytes": 10948,
+   "sha256": "887ce1bae83ac26faf5fad4e380611768e8391cd4af7f5e7e64dd1f9fe2fff1c"
+  },
+  "assets/effects/projectiles/venom_flask/venom_flask.glb": {
+   "path": "effects/projectiles/venom_flask/venom_flask.698b6440cce1.glb",
+   "bytes": 10952,
+   "sha256": "698b6440cce154b5618dca8f3f11eb5d0a7825a6c9239cbcb9b8f8f4041fa456"
   },
   "assets/enemies/archer/archer.glb": {
    "path": "enemies/archer/archer.871f3cf608d0.glb",
