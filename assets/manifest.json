@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-14c5136",
- "commit": "14c5136588df813919251b171893f1a419116c26",
+ "version": "2026.12.26-49de150",
+ "commit": "49de150212259eae4aa49eddb0fae8a343e98720",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -3087,7 +3087,21 @@
      "color": "#96b64f"
     },
     "column": {
-     "figure": "column"
+     "figure": "column",
+     "destroyed": "collapse"
+    },
+    "rock_spire": {
+     "figure": "rock",
+     "color": "#7d8790",
+     "destroyed": "collapse"
+    },
+    "dry_roots": {
+     "figure": "roots",
+     "color": "#8a6a45"
+    },
+    "rubble": {
+     "figure": "rubble",
+     "color": "#7c8084"
     },
     "trap": {
      "figure": "trap"
@@ -3106,8 +3120,8 @@
     }
    },
    "unknownObject": {
-    "figure": "barrel",
-    "color": "#8b8b7e"
+    "figure": "unknown",
+    "color": "#d58cff"
    },
    "materials": {
     "wet": {
@@ -3183,6 +3197,163 @@
     },
     "shield": {
      "effect": "barrier"
+    }
+   },
+   "idle": {
+    "speed": [
+     0.88,
+     1.12
+    ],
+    "gesture": [
+     7,
+     18
+    ],
+    "turn": 0.26,
+    "wounded": 0.35,
+    "glance": {
+     "nodes": [
+      "head",
+      "neck"
+     ],
+     "angle": 55,
+     "range": 9,
+     "every": [
+      3,
+      10
+     ],
+     "hold": [
+      1.2,
+      3.5
+     ]
+    }
+   },
+   "ambient": {
+    "fire": {
+     "every": [
+      2.5,
+      9
+     ],
+     "particles": [
+      {
+       "texture": "spark",
+       "capacity": 5,
+       "rate": 0,
+       "lifetime": [
+        0.5,
+        1.2
+       ],
+       "size": [
+        0.025,
+        0.06
+       ],
+       "speed": [
+        0.3,
+        0.8
+       ],
+       "gravity": 0.3,
+       "spread": 0.35,
+       "height": 0.05,
+       "colors": [
+        "#ffc266",
+        "#c8401a"
+       ],
+       "blend": "add",
+       "direction": "up"
+      }
+     ]
+    }
+   },
+   "destruction": {
+    "collapse": {
+     "duration": 0.7,
+     "debris": {
+      "count": 12,
+      "size": 0.17,
+      "spread": 0.55,
+      "color": "#6d7276"
+     },
+     "falling": [
+      {
+       "texture": "smoke",
+       "capacity": 14,
+       "rate": 26,
+       "lifetime": [
+        0.35,
+        0.8
+       ],
+       "size": [
+        0.12,
+        0.3
+       ],
+       "speed": [
+        0.1,
+        0.45
+       ],
+       "gravity": 0,
+       "spread": 0.7,
+       "height": 0.1,
+       "colors": [
+        "#8c8a84",
+        "#4a4a4a"
+       ],
+       "blend": "alpha",
+       "direction": "up"
+      }
+     ],
+     "landing": [
+      {
+       "texture": "smoke",
+       "capacity": 36,
+       "rate": 0,
+       "lifetime": [
+        0.6,
+        1.5
+       ],
+       "size": [
+        0.3,
+        0.75
+       ],
+       "speed": [
+        0.5,
+        1.3
+       ],
+       "gravity": -0.2,
+       "spread": 1,
+       "height": 0.1,
+       "colors": [
+        "#a09c92",
+        "#55534f"
+       ],
+       "blend": "alpha",
+       "direction": "up"
+      },
+      {
+       "texture": "chip",
+       "capacity": 22,
+       "rate": 0,
+       "lifetime": [
+        0.3,
+        0.7
+       ],
+       "size": [
+        0.04,
+        0.11
+       ],
+       "speed": [
+        1,
+        2.4
+       ],
+       "gravity": -6,
+       "spread": 0.8,
+       "height": 0.2,
+       "colors": [
+        "#6a6b6e",
+        "#38393b"
+       ],
+       "blend": "alpha",
+       "direction": "up"
+      }
+     ]
     }
    },
    "elements": {
@@ -5015,6 +5186,12 @@
      "priority": 4,
      "maxVoices": 3
     },
+    "collapse": {
+     "volume": 0.9,
+     "priority": 4,
+     "maxVoices": 3,
+     "fallback": "explosion"
+    },
     "heroDeath": {
      "volume": 0.85,
      "priority": 5,
@@ -5217,6 +5394,12 @@
     "poison": {
      "gone": "barrel"
     },
+    "column": {
+     "gone": "collapse"
+    },
+    "rock_spire": {
+     "gone": "collapse"
+    },
     "trap": {
      "used": "trap",
      "gone": "trap"
@@ -5258,7 +5441,7 @@
   "themes": {
    "vault": {
     "description": "Cool limestone, blackened iron and warm torches.",
-    "background": "#090c11",
+    "background": "#000000",
     "ambient": "#404757",
     "sky": {
      "color": "#adccff",
@@ -5278,7 +5461,7 @@
    },
    "technical": {
     "description": "Even, cold light without decoration, for technical maps.",
-    "background": "#101a22",
+    "background": "#000000",
     "ambient": "#505a66",
     "sky": {
      "color": "#dce9f5",
