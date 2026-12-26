@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.25-9de714e",
- "commit": "9de714e649b01c59f833adc297bbbc5d9f572232",
+ "version": "2026.12.26-3cb4c82",
+ "commit": "3cb4c82869e2d8158a6842210cfda784e1ced805",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
