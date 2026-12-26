@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-4b7847f",
- "commit": "4b7847fd3fed45667558ff8f290a441036d748ae",
+ "version": "2026.12.26-b767e6e",
+ "commit": "b767e6ebfad1c70d171e8ece9cea044ae2f59d23",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -878,6 +878,239 @@
     "assets/materials/dungeon_surfaces/shards_02.png",
     "assets/materials/dungeon_surfaces/shards_03.png",
     "assets/materials/dungeon_surfaces/shards_04.png"
+   ]
+  },
+  "sound/melee_swing": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/melee_swing_01.mp3",
+    "assets/audio/base/melee_swing_02.mp3",
+    "assets/audio/base/melee_swing_03.mp3"
+   ]
+  },
+  "sound/melee_hit": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/melee_hit_01.mp3",
+    "assets/audio/base/melee_hit_02.mp3"
+   ]
+  },
+  "sound/shield_block": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/shield_block.mp3"
+   ]
+  },
+  "sound/riposte": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/riposte.mp3"
+   ]
+  },
+  "sound/bow_release": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/bow_release_01.mp3",
+    "assets/audio/base/bow_release_02.mp3"
+   ]
+  },
+  "sound/arrow_flight": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/arrow_flight.mp3"
+   ]
+  },
+  "sound/arrow_hit": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/arrow_hit_01.mp3",
+    "assets/audio/base/arrow_hit_02.mp3"
+   ]
+  },
+  "sound/magic_cast": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/magic_cast.mp3"
+   ]
+  },
+  "sound/magic_hit": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/magic_hit.mp3"
+   ]
+  },
+  "sound/fire": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/fire_ignition.mp3",
+    "assets/audio/base/fire_blast.mp3"
+   ]
+  },
+  "sound/explosion": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/explosion_01.mp3",
+    "assets/audio/base/explosion_02.mp3"
+   ]
+  },
+  "sound/burning_oil": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/burning_oil.mp3"
+   ]
+  },
+  "sound/lightning": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/lightning.mp3"
+   ]
+  },
+  "sound/lightning_chain": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/lightning_chain.mp3"
+   ]
+  },
+  "sound/buff_on": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/magic_cast.mp3"
+   ]
+  },
+  "sound/buff_off": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/buff_off.mp3"
+   ]
+  },
+  "sound/debuff_on": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/debuff_on.mp3"
+   ]
+  },
+  "sound/debuff_off": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/debuff_off.mp3"
+   ]
+  },
+  "sound/step_stone": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/step_stone_01.mp3",
+    "assets/audio/base/step_stone_02.mp3"
+   ]
+  },
+  "sound/step_water": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/step_water.mp3"
+   ]
+  },
+  "sound/step_ice": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/step_ice.mp3"
+   ]
+  },
+  "sound/door": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/door.mp3"
+   ]
+  },
+  "sound/chest": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/chest.mp3"
+   ]
+  },
+  "sound/barrel": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/barrel.mp3"
+   ]
+  },
+  "sound/trap": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/trap.mp3"
+   ]
+  },
+  "sound/hero_death": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/hero_death_01.mp3",
+    "assets/audio/base/hero_death_02.mp3"
+   ]
+  },
+  "sound/enemy_death": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/enemy_death.mp3"
+   ]
+  },
+  "sound/dungeon": {
+   "license": "Original sounds generated for Catalyst, see provenance in the asset repository. All rights reserved.",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/base/dungeon_ambience.mp3"
    ]
   },
   "sound/freeze": {
@@ -1971,6 +2204,186 @@
    "bytes": 66345,
    "sha256": "b3d722aea02fa71f316c525112c1f7c9477dd6ec117ed3af93ec5531b8c6cbe3"
   },
+  "assets/audio/base/melee_swing_01.mp3": {
+   "path": "audio/base/melee_swing_01.c632026b2797.mp3",
+   "bytes": 7820,
+   "sha256": "c632026b2797d22526db81207e0e51ce06b4e8d5da16984b6780946466e6e89e"
+  },
+  "assets/audio/base/melee_swing_02.mp3": {
+   "path": "audio/base/melee_swing_02.c6c7b724ea0b.mp3",
+   "bytes": 5516,
+   "sha256": "c6c7b724ea0b43c7676c1f1f81516c47ba0f43150d4e73f8d01c3441ecfa8158"
+  },
+  "assets/audio/base/melee_swing_03.mp3": {
+   "path": "audio/base/melee_swing_03.bfa338c13a17.mp3",
+   "bytes": 6956,
+   "sha256": "bfa338c13a17d26fa54d4dcf2c55f81ffba41ff2e0e501aa969f5d88254e383e"
+  },
+  "assets/audio/base/melee_hit_01.mp3": {
+   "path": "audio/base/melee_hit_01.686da95ffa02.mp3",
+   "bytes": 7244,
+   "sha256": "686da95ffa02e301a76cc38363b88fda8dc38579421f2375515d1ce0b1d50f31"
+  },
+  "assets/audio/base/melee_hit_02.mp3": {
+   "path": "audio/base/melee_hit_02.0e93ebfe3c32.mp3",
+   "bytes": 6956,
+   "sha256": "0e93ebfe3c32c37a4174dcc235adc5253b01094508cc76ff754675195083721d"
+  },
+  "assets/audio/base/shield_block.mp3": {
+   "path": "audio/base/shield_block.c5fb82b80206.mp3",
+   "bytes": 8396,
+   "sha256": "c5fb82b80206c2a63e7e3e001d5266a9deddb79b3ccf9ded1b9a358f4216e19c"
+  },
+  "assets/audio/base/riposte.mp3": {
+   "path": "audio/base/riposte.34ae6c29a91c.mp3",
+   "bytes": 5516,
+   "sha256": "34ae6c29a91cbdf2fa75f9139fbdc5c2dfbb74dc9ae23c52de95e703f39568e3"
+  },
+  "assets/audio/base/bow_release_01.mp3": {
+   "path": "audio/base/bow_release_01.9fc2f08035fb.mp3",
+   "bytes": 6092,
+   "sha256": "9fc2f08035fb7bb0ce8bbb44c6018c2869b21d7a5d8c6e28f7abdb0679c5d669"
+  },
+  "assets/audio/base/bow_release_02.mp3": {
+   "path": "audio/base/bow_release_02.577e1c582aa4.mp3",
+   "bytes": 4076,
+   "sha256": "577e1c582aa4038b5969b12f0592b76ea2dde44ec78c6c03b88104e510ffb3d4"
+  },
+  "assets/audio/base/arrow_flight.mp3": {
+   "path": "audio/base/arrow_flight.bd863c38d60d.mp3",
+   "bytes": 4940,
+   "sha256": "bd863c38d60da7984794b2ac4cf009bc7576b3766dffaa395317415d69d33aa0"
+  },
+  "assets/audio/base/arrow_hit_01.mp3": {
+   "path": "audio/base/arrow_hit_01.3ffc35a29119.mp3",
+   "bytes": 6668,
+   "sha256": "3ffc35a2911931d841ec1e589f03a481ab8efc8ab641f8ca4b6791312c917d65"
+  },
+  "assets/audio/base/arrow_hit_02.mp3": {
+   "path": "audio/base/arrow_hit_02.57ebce5fc588.mp3",
+   "bytes": 6956,
+   "sha256": "57ebce5fc58840303035c4dcb1ecf76f1e498089d2407bce6bf5711ef426bb6a"
+  },
+  "assets/audio/base/magic_cast.mp3": {
+   "path": "audio/base/magic_cast.29fea16bdbe0.mp3",
+   "bytes": 12140,
+   "sha256": "29fea16bdbe0411b4fae0bf4f19340cb0bcc74db6f010a24bdfb574d3aa9235c"
+  },
+  "assets/audio/base/magic_hit.mp3": {
+   "path": "audio/base/magic_hit.45d8deac84dd.mp3",
+   "bytes": 11852,
+   "sha256": "45d8deac84dd9577b0355b04ed5d65135d4294c602a40c4c1cddcf6c4e7d7a79"
+  },
+  "assets/audio/base/fire_ignition.mp3": {
+   "path": "audio/base/fire_ignition.92c554458004.mp3",
+   "bytes": 7820,
+   "sha256": "92c554458004cc31bca0652a36bd0b9c5096df14c02ee642f5260f58a836389b"
+  },
+  "assets/audio/base/fire_blast.mp3": {
+   "path": "audio/base/fire_blast.556034979b8d.mp3",
+   "bytes": 9548,
+   "sha256": "556034979b8d6bcdcbb750772814fb365d0d2a17f7835e0edf6e508c920e5821"
+  },
+  "assets/audio/base/explosion_01.mp3": {
+   "path": "audio/base/explosion_01.850194449766.mp3",
+   "bytes": 12140,
+   "sha256": "8501944497665fb604c0c9efddd62bcd0960749147e982fada679b9be851ab68"
+  },
+  "assets/audio/base/explosion_02.mp3": {
+   "path": "audio/base/explosion_02.41b92887e4b2.mp3",
+   "bytes": 8108,
+   "sha256": "41b92887e4b2e9318e2b5f34db21bd264d45ba109281002d5af102515a98bbc7"
+  },
+  "assets/audio/base/burning_oil.mp3": {
+   "path": "audio/base/burning_oil.2c0289ef5e62.mp3",
+   "bytes": 20780,
+   "sha256": "2c0289ef5e627dd0370b73bd79dedc80391091126d9b946189bc57c73b03bc54"
+  },
+  "assets/audio/base/lightning.mp3": {
+   "path": "audio/base/lightning.053b30a28a38.mp3",
+   "bytes": 8108,
+   "sha256": "053b30a28a3831f007f7b6c6c4cbc26ace116990028bdbddc8881b9314450d14"
+  },
+  "assets/audio/base/lightning_chain.mp3": {
+   "path": "audio/base/lightning_chain.516aea7f6585.mp3",
+   "bytes": 13580,
+   "sha256": "516aea7f6585312983b7987e3c54544d4df288293df0c29aef8f716ae42b9821"
+  },
+  "assets/audio/base/buff_off.mp3": {
+   "path": "audio/base/buff_off.137c76de4a0d.mp3",
+   "bytes": 12140,
+   "sha256": "137c76de4a0db383b6d3b8386212b505f0fb282b710843cf6b4c60b39f2348f6"
+  },
+  "assets/audio/base/debuff_on.mp3": {
+   "path": "audio/base/debuff_on.994711d7489a.mp3",
+   "bytes": 13580,
+   "sha256": "994711d7489a3ac224f8c1bfd6587cc040247ad370236c427454fe6f1cdd90fa"
+  },
+  "assets/audio/base/debuff_off.mp3": {
+   "path": "audio/base/debuff_off.e083e771f511.mp3",
+   "bytes": 13580,
+   "sha256": "e083e771f511455ec8500c28e1b6fb4e3df343b02af3f45cbe5373b64eacd285"
+  },
+  "assets/audio/base/step_stone_01.mp3": {
+   "path": "audio/base/step_stone_01.09c9152e4d02.mp3",
+   "bytes": 7244,
+   "sha256": "09c9152e4d02122181fe595f2aa6f1f53cb9f44bee509579d433daa693c3efb6"
+  },
+  "assets/audio/base/step_stone_02.mp3": {
+   "path": "audio/base/step_stone_02.a18e8427b488.mp3",
+   "bytes": 7532,
+   "sha256": "a18e8427b488f7c34c19bfa39112a953f73b1f3cb92887e39b9bf12b00466fab"
+  },
+  "assets/audio/base/step_water.mp3": {
+   "path": "audio/base/step_water.84d111e4b5b7.mp3",
+   "bytes": 5804,
+   "sha256": "84d111e4b5b70955d0bbd8fa1d666c4fb2a747b1019f2097a0bdd8406447b1c2"
+  },
+  "assets/audio/base/step_ice.mp3": {
+   "path": "audio/base/step_ice.da0cc5160f7c.mp3",
+   "bytes": 5804,
+   "sha256": "da0cc5160f7c7d9e78c0a0032085976c6f38563bc31cc4f1cbf31dd92f757726"
+  },
+  "assets/audio/base/door.mp3": {
+   "path": "audio/base/door.114d8a347c2e.mp3",
+   "bytes": 13004,
+   "sha256": "114d8a347c2e6338d75200e5f8d30a492e9de69ea58b27b17d83358aabc6130b"
+  },
+  "assets/audio/base/chest.mp3": {
+   "path": "audio/base/chest.61aa786944e0.mp3",
+   "bytes": 9836,
+   "sha256": "61aa786944e012d3d89ce770652759caa7031310ffbe46b5568e31830f484b0b"
+  },
+  "assets/audio/base/barrel.mp3": {
+   "path": "audio/base/barrel.e422670e142d.mp3",
+   "bytes": 12428,
+   "sha256": "e422670e142d8b565723e36ddd18c9b8045742d4765aa98c39cf437f96d6495c"
+  },
+  "assets/audio/base/trap.mp3": {
+   "path": "audio/base/trap.02a997929251.mp3",
+   "bytes": 10124,
+   "sha256": "02a997929251b9777cf6e9ceb438f8c259222d27590fd703b75c70f0eaceeaba"
+  },
+  "assets/audio/base/hero_death_01.mp3": {
+   "path": "audio/base/hero_death_01.cfdfcfb73118.mp3",
+   "bytes": 14156,
+   "sha256": "cfdfcfb73118150f1153515e0bb3ef445c16a8f9255b43412c4c259c6e741f68"
+  },
+  "assets/audio/base/hero_death_02.mp3": {
+   "path": "audio/base/hero_death_02.f0a47dc89cb9.mp3",
+   "bytes": 8396,
+   "sha256": "f0a47dc89cb9b8c072eb347002c3b21b5277a063d2736b425adb42e86af94f7b"
+  },
+  "assets/audio/base/enemy_death.mp3": {
+   "path": "audio/base/enemy_death.f0a100a5565f.mp3",
+   "bytes": 13580,
+   "sha256": "f0a100a5565fdb62c57e5cee99c300e59fefed185d91997f948bb0d5abb42c45"
+  },
+  "assets/audio/base/dungeon_ambience.mp3": {
+   "path": "audio/base/dungeon_ambience.bb1729e2e579.mp3",
+   "bytes": 248876,
+   "sha256": "bb1729e2e579d1463a24ea00a51680c2a3985b3a83339fbd37ce7e9b3e02e361"
+  },
   "assets/audio/sfx/freeze_01.ogg": {
    "path": "audio/sfx/freeze_01.1cb4ae7a00be.ogg",
    "bytes": 13438,
@@ -2130,6 +2543,790 @@
    "path": "props/water_barrel/water_barrel.f47820d90da6.glb",
    "bytes": 121072,
    "sha256": "f47820d90da6d3ff7ff16c8b5d6588db2096c60d8d5d28da73e3a84718614e13"
+  }
+ },
+ "presentation": {
+  "visuals": {
+   "classes": {
+    "Warrior": {
+     "color": "#477e88",
+     "accent": "#68c4b1",
+     "icon": "⚔",
+     "figure": {
+      "body": "plate",
+      "heavy": true,
+      "head": "open_helm",
+      "weapon": "sword",
+      "shield": "kite",
+      "cape": {
+       "color": "#723832"
+      }
+     }
+    },
+    "Wizard": {
+     "color": "#716aa1",
+     "accent": "#a6aff4",
+     "icon": "✦",
+     "figure": {
+      "body": "robe",
+      "head": "hood",
+      "weapon": "staff",
+      "cape": {
+       "width": 0.57
+      },
+      "details": [
+       "beard"
+      ]
+     }
+    },
+    "Ranger": {
+     "color": "#74834a",
+     "accent": "#b9ce7a",
+     "icon": "➶",
+     "figure": {
+      "body": "tunic",
+      "head": "hood",
+      "weapon": "bow",
+      "cape": {},
+      "details": [
+       "eyes"
+      ]
+     }
+    },
+    "Rogue": {
+     "color": "#795465",
+     "accent": "#d3a0dc",
+     "icon": "◆",
+     "figure": {
+      "body": "tunic",
+      "head": "hood",
+      "weapon": "blades",
+      "cape": {
+       "color": "#54353c",
+       "bottom": 0.38
+      },
+      "details": [
+       "eyes",
+       "veil"
+      ]
+     }
+    }
+   },
+   "enemies": {
+    "guard": {
+     "color": "#8d4e46",
+     "figure": {
+      "body": "plate",
+      "head": "closed_helm",
+      "weapon": "sword",
+      "shield": "round"
+     }
+    },
+    "archer": {
+     "color": "#9a6456",
+     "figure": {
+      "body": "tunic",
+      "head": "hood",
+      "weapon": "bow",
+      "cape": {}
+     }
+    },
+    "spore": {
+     "color": "#869b44",
+     "figure": {
+      "body": "robe",
+      "head": "hood",
+      "weapon": "claw",
+      "details": [
+       "fungus"
+      ]
+     }
+    },
+    "cinder": {
+     "color": "#b45b32",
+     "figure": {
+      "body": "tunic",
+      "head": "charred",
+      "weapon": "sword",
+      "details": [
+       "horns"
+      ]
+     }
+    },
+    "drowned": {
+     "color": "#477f86",
+     "figure": {
+      "body": "tunic",
+      "head": "skull",
+      "weapon": "sword",
+      "cape": {
+       "color": "#39514b"
+      },
+      "details": [
+       "barnacles"
+      ]
+     }
+    },
+    "boss": {
+     "color": "#b59457",
+     "figure": {
+      "body": "plate",
+      "heavy": true,
+      "head": "closed_helm",
+      "weapon": "sword",
+      "shield": "round",
+      "cape": {},
+      "details": [
+       "crown"
+      ],
+      "width": 1.16,
+      "height": 1.35
+     }
+    }
+   },
+   "unknownUnit": {
+    "color": "#b76d57",
+    "accent": "#c4a26a",
+    "figure": {
+     "body": "tunic",
+     "head": "hood",
+     "weapon": "sword"
+    }
+   },
+   "objects": {
+    "water": {
+     "figure": "barrel",
+     "color": "#257d96"
+    },
+    "oil": {
+     "figure": "barrel",
+     "color": "#94702f"
+    },
+    "poison": {
+     "figure": "barrel",
+     "color": "#96b64f"
+    },
+    "column": {
+     "figure": "column"
+    },
+    "trap": {
+     "figure": "trap"
+    },
+    "sluice": {
+     "figure": "valve"
+    },
+    "sluice-open": {
+     "figure": "channel"
+    },
+    "door": {
+     "figure": "door"
+    },
+    "chest": {
+     "figure": "chest"
+    }
+   },
+   "unknownObject": {
+    "figure": "barrel",
+    "color": "#8b8b7e"
+   },
+   "materials": {
+    "wet": {
+     "letter": "≈",
+     "color": "#269dce",
+     "finish": "wet",
+     "legend": "#207b9b"
+    },
+    "metal": {
+     "letter": "◆",
+     "color": "#8397aa",
+     "finish": "metal",
+     "legend": "#8899a6"
+    },
+    "oil": {
+     "letter": "●",
+     "color": "#c18b39",
+     "finish": "oil",
+     "legend": "#b88642"
+    },
+    "slick": {
+     "letter": "◈",
+     "color": "#58b3a5",
+     "finish": "slick",
+     "marked": true,
+     "legend": "#4ba7af"
+    },
+    "poison": {
+     "letter": "☠",
+     "color": "#8cbc49",
+     "cloud": "poison",
+     "legend": "#8dbb47"
+    },
+    "fire": {
+     "letter": "▲",
+     "color": "#f26c30",
+     "finish": "fire",
+     "cloud": "fire",
+     "legend": "#db5c2f"
+    },
+    "ice": {
+     "letter": "❄",
+     "color": "#99e2f5",
+     "finish": "ice",
+     "legend": "#9cdae9"
+    },
+    "shards": {
+     "letter": "✧",
+     "color": "#d5e6ec",
+     "finish": "shards",
+     "legend": "#d5e6ec"
+    },
+    "steam": {
+     "letter": "≋",
+     "color": "#a6babb",
+     "cloud": "steam"
+    },
+    "smoke": {
+     "letter": "≡",
+     "color": "#9d8caf",
+     "cloud": "smoke"
+    }
+   },
+   "unknownMaterial": {
+    "letter": "?",
+    "color": "#888888",
+    "finish": "slick",
+    "cloud": "steam"
+   },
+   "statuses": {
+    "burning": {
+     "effect": "flames"
+    },
+    "shield": {
+     "effect": "barrier"
+    }
+   },
+   "elements": {
+    "lightning": {
+     "color": "#9fd9ff",
+     "beam": true
+    },
+    "frost": {
+     "color": "#8de8f7"
+    },
+    "fire": {
+     "color": "#ffad57"
+    },
+    "poison": {
+     "color": "#b7d76b"
+    },
+    "water": {
+     "color": "#7fc6d9"
+    },
+    "oil": {
+     "color": "#d8ae6a"
+    }
+   },
+   "actions": {
+    "color": "#e8d8ae",
+    "spellColor": "#c4a4ff",
+    "motions": [
+     {
+      "all": [
+       "Projectile"
+      ],
+      "none": [
+       "Spell"
+      ],
+      "motion": "arrow"
+     },
+     {
+      "any": [
+       "Spell",
+       "Throwable",
+       "Poison"
+      ],
+      "motion": "spell"
+     },
+     {
+      "any": [
+       "Debuff"
+      ],
+      "motion": "utility"
+     },
+     {
+      "any": [
+       "Melee"
+      ],
+      "motion": "melee"
+     }
+    ]
+   },
+   "icons": {
+    "Move": "◇",
+    "Rest": "✚",
+    "Delay": "◷",
+    "Chest": "▣",
+    "Strike": "⚔",
+    "Bash": "▰",
+    "Taunt": "!",
+    "Sweep": "◌",
+    "Shove": "→",
+    "Pull": "←",
+    "Shield Wall": "⬟",
+    "Fireball": "✹",
+    "Lightning": "ϟ",
+    "Frost": "❄",
+    "Teleport": "◎",
+    "Bolt": "✦",
+    "Rain": "⋰",
+    "Gust": "≋",
+    "Arrow": "➶",
+    "Volley": "⋙",
+    "Mark": "⊕",
+    "Scout": "◉",
+    "Fire arrow": "➶",
+    "Frost arrow": "❄",
+    "Backstab": "†",
+    "Sneak": "◈",
+    "Poison": "☠",
+    "Unlock": "⚿",
+    "Throw oil": "◒",
+    "Venom flask": "◈",
+    "Interact": "⚙"
+   },
+   "unknownIcon": "◇"
+  },
+  "audio": {
+   "sounds": {
+    "meleeSwing": {
+     "volume": 0.72,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "meleeHit": {
+     "volume": 0.85,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "shieldBlock": {
+     "volume": 0.85,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "riposte": {
+     "volume": 0.83,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "bowRelease": {
+     "volume": 0.72,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "arrowFlight": {
+     "volume": 0.5,
+     "priority": 1,
+     "maxVoices": 3
+    },
+    "arrowHit": {
+     "volume": 0.8,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "magicCast": {
+     "volume": 0.68,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "magicHit": {
+     "volume": 0.83,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "fire": {
+     "volume": 0.88,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "explosion": {
+     "volume": 0.95,
+     "priority": 5,
+     "maxVoices": 2
+    },
+    "burningOil": {
+     "volume": 0.86,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "lightning": {
+     "volume": 0.87,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "lightningChain": {
+     "volume": 0.91,
+     "priority": 5,
+     "maxVoices": 2
+    },
+    "freeze": {
+     "volume": 0.8,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "iceBreak": {
+     "volume": 0.9,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "gas": {
+     "volume": 0.65,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "steam": {
+     "volume": 0.6,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "wind": {
+     "volume": 0.68,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "buffOn": {
+     "volume": 0.55,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "buffOff": {
+     "volume": 0.52,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "debuffOn": {
+     "volume": 0.65,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "debuffOff": {
+     "volume": 0.5,
+     "priority": 2,
+     "maxVoices": 3
+    },
+    "stepStone": {
+     "volume": 0.48,
+     "priority": 1,
+     "maxVoices": 4
+    },
+    "stepWater": {
+     "volume": 0.52,
+     "priority": 1,
+     "maxVoices": 4
+    },
+    "stepIce": {
+     "volume": 0.52,
+     "priority": 1,
+     "maxVoices": 4
+    },
+    "door": {
+     "volume": 0.78,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "chest": {
+     "volume": 0.75,
+     "priority": 3,
+     "maxVoices": 3
+    },
+    "barrel": {
+     "volume": 0.82,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "trap": {
+     "volume": 0.9,
+     "priority": 4,
+     "maxVoices": 3
+    },
+    "heroDeath": {
+     "volume": 0.85,
+     "priority": 5,
+     "maxVoices": 3
+    },
+    "enemyDeath": {
+     "volume": 0.9,
+     "priority": 5,
+     "maxVoices": 3
+    },
+    "dungeon": {
+     "volume": 0.45,
+     "priority": 0,
+     "maxVoices": 1,
+     "channel": "ambience"
+    }
+   },
+   "events": {
+    "step": "stepStone",
+    "hit": "meleeHit",
+    "environmentHit": "magicHit",
+    "heroDeath": "heroDeath",
+    "enemyDeath": "enemyDeath",
+    "ambience": "dungeon"
+   },
+   "actions": [
+    {
+     "action": "Riposte",
+     "cast": [
+      "riposte"
+     ]
+    },
+    {
+     "action": "Rest",
+     "cast": [
+      "buffOn"
+     ]
+    },
+    {
+     "action": "Unlock",
+     "target": "door"
+    },
+    {
+     "all": [
+      "Projectile"
+     ],
+     "none": [
+      "Spell"
+     ],
+     "cast": [
+      "bowRelease",
+      {
+       "sound": "arrowFlight",
+       "delay": 90
+      }
+     ],
+     "hit": "arrowHit"
+    },
+    {
+     "any": [
+      "Debuff"
+     ],
+     "cast": [],
+     "hit": "magicHit",
+     "target": "debuffOn"
+    },
+    {
+     "any": [
+      "Melee"
+     ],
+     "cast": [
+      "meleeSwing"
+     ],
+     "hit": "meleeHit"
+    },
+    {
+     "element": "lightning",
+     "hit": "lightning",
+     "reaction": {
+      "sound": "lightningChain",
+      "at": "environmentHit"
+     }
+    },
+    {
+     "element": "fire",
+     "reacts": false,
+     "hit": "fire"
+    },
+    {
+     "element": "fire",
+     "reaction": {
+      "sound": "fire",
+      "at": "hit",
+      "unless": [
+       "explosion",
+       "burningOil"
+      ]
+     }
+    },
+    {
+     "element": "frost",
+     "target": "magicHit"
+    },
+    {
+     "any": [
+      "Wind"
+     ],
+     "reaction": {
+      "sound": "wind",
+      "at": "area"
+     }
+    },
+    {
+     "any": [
+      "Spell",
+      "Throwable",
+      "Displacement"
+     ],
+     "cast": [
+      "magicCast"
+     ],
+     "hit": "magicHit"
+    },
+    {
+     "any": [
+      "Buff"
+     ],
+     "cast": [
+      "buffOn"
+     ]
+    }
+   ],
+   "materials": {
+    "wet": {
+     "step": "stepWater"
+    },
+    "slick": {
+     "step": "stepWater"
+    },
+    "ice": {
+     "step": "stepIce"
+    }
+   },
+   "changes": [
+    {
+     "from": [
+      "poison"
+     ],
+     "to": [
+      "smoke"
+     ],
+     "sound": "explosion"
+    },
+    {
+     "from": [
+      "oil",
+      "slick"
+     ],
+     "to": [
+      "fire"
+     ],
+     "sound": "burningOil"
+    },
+    {
+     "to": [
+      "ice"
+     ],
+     "sound": "freeze"
+    },
+    {
+     "from": [
+      "ice"
+     ],
+     "to": [
+      "wet",
+      "shards"
+     ],
+     "sound": "iceBreak"
+    },
+    {
+     "to": [
+      "steam"
+     ],
+     "sound": "steam"
+    },
+    {
+     "to": [
+      "poison"
+     ],
+     "sound": "gas"
+    }
+   ],
+   "objects": {
+    "oil": {
+     "gone": "barrel"
+    },
+    "water": {
+     "gone": "barrel"
+    },
+    "poison": {
+     "gone": "barrel"
+    },
+    "trap": {
+     "used": "trap",
+     "gone": "trap"
+    },
+    "chest": {
+     "used": "chest"
+    },
+    "door": {
+     "used": "door"
+    }
+   },
+   "statuses": {
+    "shield": {
+     "ended": "buffOff",
+     "guards": "shieldBlock"
+    },
+    "scout": {
+     "ended": "buffOff"
+    },
+    "hidden": {
+     "ended": "buffOff"
+    },
+    "marked": {
+     "ended": "debuffOff"
+    },
+    "poison": {
+     "ended": "debuffOff"
+    },
+    "burning": {
+     "ended": "debuffOff"
+    },
+    "taunt": {
+     "ended": "debuffOff"
+    }
+   },
+   "units": {},
+   "music": {}
+  },
+  "themes": {
+   "vault": {
+    "description": "Cool limestone, blackened iron and warm torches.",
+    "background": "#090c11",
+    "ambient": "#404757",
+    "sky": {
+     "color": "#adccff",
+     "ground": "#293040",
+     "intensity": 0.71
+    },
+    "sun": {
+     "color": "#ffdbb3",
+     "intensity": 0.98
+    },
+    "torch": "#ff7a30",
+    "decoration": [
+     "wall_brazier",
+     "wall_pier",
+     "door_frame"
+    ]
+   },
+   "technical": {
+    "description": "Even, cold light without decoration, for technical maps.",
+    "background": "#101a22",
+    "ambient": "#505a66",
+    "sky": {
+     "color": "#dce9f5",
+     "ground": "#3a4654",
+     "intensity": 0.85
+    },
+    "sun": {
+     "color": "#e8f2ff",
+     "intensity": 0.9
+    },
+    "torch": "#8fc7ff",
+    "decoration": [
+     "door_frame"
+    ]
+   }
   }
  }
 }
