@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-205623e",
- "commit": "205623e785b2dd049957d3648625108a68ce8c1c",
+ "version": "2026.12.26-b359eca",
+ "commit": "b359ecad245fb552fc610dbb3a55c38a68ce0d1a",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -1233,6 +1233,29 @@
     },
     "death": {
      "clip": "death"
+    },
+    "volley": {
+     "clip": "volley",
+     "impact_fraction": 0.667,
+     "release_fraction": 0.667
+    },
+    "mark": {
+     "clip": "mark",
+     "impact_fraction": 0.54
+    },
+    "scout": {
+     "clip": "scout",
+     "impact_fraction": 0.4
+    },
+    "fire_arrow": {
+     "clip": "fire_arrow",
+     "impact_fraction": 0.714,
+     "release_fraction": 0.714
+    },
+    "frost_arrow": {
+     "clip": "frost_arrow",
+     "impact_fraction": 0.727,
+     "release_fraction": 0.727
     }
    },
    "files": [
@@ -2473,9 +2496,9 @@
    "sha256": "2509f0cba4a859d1de95a543504c9fb867276cbee79093097a8bc6188b38bea2"
   },
   "assets/characters/ranger/ranger.glb": {
-   "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
-   "bytes": 806692,
-   "sha256": "e5746bb8a0c2d5d375f4383b46defb5bb0f10c4682397fc858585609eca62a89"
+   "path": "characters/ranger/ranger.8b196e5ab3bb.glb",
+   "bytes": 921688,
+   "sha256": "8b196e5ab3bbe06f19081cfe6042eadb5e1e25e1af3ac32941b50b8ed556980e"
   },
   "assets/characters/rogue/rogue.glb": {
    "path": "characters/rogue/rogue.97b47675807d.glb",
