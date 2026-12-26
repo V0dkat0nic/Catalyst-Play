@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-8435835",
- "commit": "8435835ee334527fc0e83692b0ab7454711f8ae3",
+ "version": "2026.12.26-1167b5f",
+ "commit": "1167b5fdee031d4371f5ab5ba1397c298f5bab75",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -265,27 +265,27 @@
   "impact/strike": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 22,
+   "pixelated": false,
+   "capacity": 90,
    "rate": 14,
    "lifetime": [
-    0.22,
-    0.45
+    0.14,
+    0.42
    ],
    "size": [
-    0.09,
-    0.2
+    0.03,
+    0.12
    ],
    "speed": [
-    1.4,
-    2.8
+    1.1,
+    3.4
    ],
-   "gravity": -7,
-   "spread": 0.28,
+   "gravity": -9,
+   "spread": 0.3,
    "height": 0.2,
    "colors": [
-    "#fff2c4",
-    "#ff7a1a"
+    "#ffd9a0",
+    "#a62a08"
    ],
    "blend": "add",
    "files": [
@@ -295,27 +295,27 @@
   "impact/bash": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 20,
+   "pixelated": false,
+   "capacity": 30,
    "rate": 14,
    "lifetime": [
-    0.4,
-    0.75
+    0.35,
+    0.8
    ],
    "size": [
     0.14,
-    0.32
+    0.4
    ],
    "speed": [
-    0.5,
+    0.35,
     1.3
    ],
-   "gravity": -1.5,
-   "spread": 0.34,
+   "gravity": -2.2,
+   "spread": 0.3,
    "height": 0.2,
    "colors": [
-    "#d8c8a8",
-    "#5a5048"
+    "#8c7c68",
+    "#34302e"
    ],
    "blend": "alpha",
    "files": [
@@ -325,27 +325,27 @@
   "impact/sweep": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
+   "pixelated": false,
    "capacity": 26,
    "rate": 14,
    "lifetime": [
-    0.2,
-    0.42
+    0.14,
+    0.38
    ],
    "size": [
-    0.12,
-    0.24
+    0.14,
+    0.4
    ],
    "speed": [
-    1.2,
-    2.6
+    1,
+    2.8
    ],
    "gravity": -6,
-   "spread": 0.4,
+   "spread": 0.34,
    "height": 0.2,
    "colors": [
-    "#f4f8ff",
-    "#c87838"
+    "#8b97a8",
+    "#4a2a1c"
    ],
    "blend": "add",
    "files": [
@@ -1028,6 +1028,18 @@
     "riposte": {
      "clip": "riposte",
      "impact_fraction": 0.5
+    },
+    "strike": {
+     "clip": "strike",
+     "impact_fraction": 0.53
+    },
+    "bash": {
+     "clip": "bash",
+     "impact_fraction": 0.52
+    },
+    "sweep": {
+     "clip": "sweep",
+     "impact_fraction": 0.44
     }
    },
    "files": [
@@ -1675,19 +1687,19 @@
    "sha256": "9371c49179f6c00e8345515b4ae7a0b27887f0b2d66192431a32ca6772cd83d4"
   },
   "assets/effects/impacts/strike.png": {
-   "path": "effects/impacts/strike.fc7375cd898d.png",
-   "bytes": 225,
-   "sha256": "fc7375cd898d56acbec17e455417a74e0765d648407d61dd8af2234ea9d5ec99"
+   "path": "effects/impacts/strike.dbd161bb4621.png",
+   "bytes": 7077,
+   "sha256": "dbd161bb46211e4697203eb19a0e66d425ca408d4ba405f58fa65e1a8252697e"
   },
   "assets/effects/impacts/bash.png": {
-   "path": "effects/impacts/bash.1c8a815ab956.png",
-   "bytes": 202,
-   "sha256": "1c8a815ab956685fd187b3a6c6a56f8026546a0b95762275e89404555b2bb4b7"
+   "path": "effects/impacts/bash.cabfdf71173e.png",
+   "bytes": 8405,
+   "sha256": "cabfdf71173e7e1e7dd886fb94dfcefe82d75b8b9dec0a6855ab1b9a6a363ece"
   },
   "assets/effects/impacts/sweep.png": {
-   "path": "effects/impacts/sweep.9bebe39f6a89.png",
-   "bytes": 196,
-   "sha256": "9bebe39f6a8929c1b9d3e0067dd3d4e023a20d3132693e352878e41fa6011826"
+   "path": "effects/impacts/sweep.30607659dad6.png",
+   "bytes": 6702,
+   "sha256": "30607659dad629153a552c328c1a4bcb3dd973e6c7dc31c40ebaa5283efb7e77"
   },
   "assets/effects/impacts/fireball.png": {
    "path": "effects/impacts/fireball.5661b9359842.png",
@@ -1940,9 +1952,9 @@
    "sha256": "c7254ecb3c92e611fe48e37b08264911b9e0881c7e29411a68fb21c562b76f3d"
   },
   "assets/characters/warrior/warrior.glb": {
-   "path": "characters/warrior/warrior.7063e5dbefb1.glb",
-   "bytes": 724936,
-   "sha256": "7063e5dbefb1f6e6c4463f2ff8887f1a5e1bb07e359b4067f9749f7d1751456d"
+   "path": "characters/warrior/warrior.62e8043b672d.glb",
+   "bytes": 785240,
+   "sha256": "62e8043b672d155e0db6ef1770497e36e66a77c31f1acea6370c9f4c423e3a30"
   },
   "assets/characters/wizard/wizard.glb": {
    "path": "characters/wizard/wizard.da0415b691f1.glb",
