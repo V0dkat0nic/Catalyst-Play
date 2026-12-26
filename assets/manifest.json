@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-1167b5f",
- "commit": "1167b5fdee031d4371f5ab5ba1397c298f5bab75",
+ "version": "2026.12.26-4b7847f",
+ "commit": "4b7847fd3fed45667558ff8f290a441036d748ae",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -878,6 +878,51 @@
     "assets/materials/dungeon_surfaces/shards_02.png",
     "assets/materials/dungeon_surfaces/shards_03.png",
     "assets/materials/dungeon_surfaces/shards_04.png"
+   ]
+  },
+  "sound/freeze": {
+   "license": "Processed from the Sonniss GameAudioGDC 2026 bundle (royalty-free license), see LICENSES/sonniss_gdc_2026.md",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/sfx/freeze_01.ogg",
+    "assets/audio/sfx/freeze_02.ogg"
+   ]
+  },
+  "sound/ice_break": {
+   "license": "Processed from the Sonniss GameAudioGDC 2026 bundle (royalty-free license), see LICENSES/sonniss_gdc_2026.md",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/sfx/ice_break_01.ogg",
+    "assets/audio/sfx/ice_break_02.ogg"
+   ]
+  },
+  "sound/gas": {
+   "license": "Processed from the Sonniss GameAudioGDC 2026 bundle (royalty-free license), see LICENSES/sonniss_gdc_2026.md",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/sfx/gas_01.ogg",
+    "assets/audio/sfx/gas_02.ogg"
+   ]
+  },
+  "sound/steam": {
+   "license": "Processed from the Sonniss GameAudioGDC 2026 bundle (royalty-free license), see LICENSES/sonniss_gdc_2026.md",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/sfx/steam_01.ogg",
+    "assets/audio/sfx/steam_02.ogg"
+   ]
+  },
+  "sound/wind": {
+   "license": "Processed from the Sonniss GameAudioGDC 2026 bundle (royalty-free license), see LICENSES/sonniss_gdc_2026.md",
+   "type": "audio",
+   "volume": 1,
+   "files": [
+    "assets/audio/sfx/wind_01.ogg",
+    "assets/audio/sfx/wind_02.ogg"
    ]
   },
   "object/door_frame": {
@@ -1925,6 +1970,56 @@
    "path": "materials/dungeon_surfaces/shards_04.b3d722aea02f.png",
    "bytes": 66345,
    "sha256": "b3d722aea02fa71f316c525112c1f7c9477dd6ec117ed3af93ec5531b8c6cbe3"
+  },
+  "assets/audio/sfx/freeze_01.ogg": {
+   "path": "audio/sfx/freeze_01.1cb4ae7a00be.ogg",
+   "bytes": 13438,
+   "sha256": "1cb4ae7a00beade311f3e1c9e469ce6d8a259a8a04e14afb5fddbb36c1e45f52"
+  },
+  "assets/audio/sfx/freeze_02.ogg": {
+   "path": "audio/sfx/freeze_02.402fd878436e.ogg",
+   "bytes": 13148,
+   "sha256": "402fd878436eb5bdc3681b992f02babb80acff4150d52a2f5e50b7872dfacea9"
+  },
+  "assets/audio/sfx/ice_break_01.ogg": {
+   "path": "audio/sfx/ice_break_01.bd66476528b3.ogg",
+   "bytes": 13466,
+   "sha256": "bd66476528b3a9793197506cb60554a655afb7d0a573c207dedaf3f4ea1b01c0"
+  },
+  "assets/audio/sfx/ice_break_02.ogg": {
+   "path": "audio/sfx/ice_break_02.9d9fcc710b28.ogg",
+   "bytes": 11785,
+   "sha256": "9d9fcc710b28dfcf9605eaa1b12b591776d54078df10efa7fb9fb4f2ac563445"
+  },
+  "assets/audio/sfx/gas_01.ogg": {
+   "path": "audio/sfx/gas_01.2e504d0e0743.ogg",
+   "bytes": 12893,
+   "sha256": "2e504d0e07432f0343ec723cdf36c35a7fbdd1e9875019789c4eda8c27f99ea1"
+  },
+  "assets/audio/sfx/gas_02.ogg": {
+   "path": "audio/sfx/gas_02.1cac9ab5343e.ogg",
+   "bytes": 12751,
+   "sha256": "1cac9ab5343e38711ee1435b0d17888866e4ebc6dd72ca6121347b4d5d75ee6b"
+  },
+  "assets/audio/sfx/steam_01.ogg": {
+   "path": "audio/sfx/steam_01.0724e7eac019.ogg",
+   "bytes": 12280,
+   "sha256": "0724e7eac019f370ee77921f769816d39e3b448bdf7060b0292344cf4b790ebb"
+  },
+  "assets/audio/sfx/steam_02.ogg": {
+   "path": "audio/sfx/steam_02.4d72ae228df1.ogg",
+   "bytes": 13573,
+   "sha256": "4d72ae228df18d7149a9b448d6705b2f4f443e021324e2369a2614b0b9f5b334"
+  },
+  "assets/audio/sfx/wind_01.ogg": {
+   "path": "audio/sfx/wind_01.952cd498dc44.ogg",
+   "bytes": 14035,
+   "sha256": "952cd498dc441b0b9146e087cc03cf70cf9ea0767458b268200e62338c975df3"
+  },
+  "assets/audio/sfx/wind_02.ogg": {
+   "path": "audio/sfx/wind_02.0f9708711f28.ogg",
+   "bytes": 13967,
+   "sha256": "0f9708711f282d6c47189edcf6d94176b963add44f193ddb893618e0d0b2da95"
   },
   "assets/architecture/door_frame/door_frame.glb": {
    "path": "architecture/door_frame/door_frame.dc5c6a5f66a8.glb",
