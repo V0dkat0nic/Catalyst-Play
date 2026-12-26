@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-bb4a58a",
- "commit": "bb4a58a3fd42c08335d5f8cabb892b295838c576",
+ "version": "2026.12.26-8435835",
+ "commit": "8435835ee334527fc0e83692b0ab7454711f8ae3",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -880,6 +880,54 @@
     "assets/materials/dungeon_surfaces/shards_04.png"
    ]
   },
+  "object/door_frame": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/architecture/door_frame/door_frame.glb"
+   ]
+  },
+  "object/wall_brazier": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/architecture/wall_brazier/wall_brazier.glb"
+   ]
+  },
+  "object/wall_pier": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/architecture/wall_pier/wall_pier.glb"
+   ]
+  },
   "unit/ranger": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -1252,6 +1300,22 @@
     "assets/props/column/column.glb"
    ]
   },
+  "object/corpse": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/corpse/corpse.glb"
+   ]
+  },
   "object/oil": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -1298,6 +1362,22 @@
    "animations": {},
    "files": [
     "assets/props/sluice/sluice.glb"
+   ]
+  },
+  "object/sluice_open": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "model",
+   "scale": 1,
+   "rotation": 0,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "pixelated": true,
+   "animations": {},
+   "files": [
+    "assets/props/sluice_open/sluice_open.glb"
    ]
   },
   "object/trap": {
@@ -1834,6 +1914,21 @@
    "bytes": 66345,
    "sha256": "b3d722aea02fa71f316c525112c1f7c9477dd6ec117ed3af93ec5531b8c6cbe3"
   },
+  "assets/architecture/door_frame/door_frame.glb": {
+   "path": "architecture/door_frame/door_frame.dc5c6a5f66a8.glb",
+   "bytes": 142756,
+   "sha256": "dc5c6a5f66a835506f01bbea5903d1978db5b66e01b803fbaefca9d85e08007e"
+  },
+  "assets/architecture/wall_brazier/wall_brazier.glb": {
+   "path": "architecture/wall_brazier/wall_brazier.8b727670b9a1.glb",
+   "bytes": 131232,
+   "sha256": "8b727670b9a1853e3121d6e9ab121d93b8c935417041006c89baa86e64c8fdb0"
+  },
+  "assets/architecture/wall_pier/wall_pier.glb": {
+   "path": "architecture/wall_pier/wall_pier.2509f0cba4a8.glb",
+   "bytes": 109484,
+   "sha256": "2509f0cba4a859d1de95a543504c9fb867276cbee79093097a8bc6188b38bea2"
+  },
   "assets/characters/ranger/ranger.glb": {
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
    "bytes": 806692,
@@ -1894,6 +1989,11 @@
    "bytes": 114888,
    "sha256": "50be9a74281ec3cc6044c878ec9a32ebdbb4e3b9a5515bb0d5bf0a1d7c37278e"
   },
+  "assets/props/corpse/corpse.glb": {
+   "path": "props/corpse/corpse.2339fe9efccd.glb",
+   "bytes": 125472,
+   "sha256": "2339fe9efccdccbde140fd518baee97dd5ab7ae7ac5c7d96dfcf22b96f951501"
+  },
   "assets/props/oil_barrel/oil_barrel.glb": {
    "path": "props/oil_barrel/oil_barrel.67a370ad7546.glb",
    "bytes": 122748,
@@ -1908,6 +2008,11 @@
    "path": "props/sluice/sluice.141012e0c9cf.glb",
    "bytes": 114000,
    "sha256": "141012e0c9cf81f82a944e1a2c72fb49cfbc182264628dfc8dd5342eb5bbc881"
+  },
+  "assets/props/sluice_open/sluice_open.glb": {
+   "path": "props/sluice_open/sluice_open.26ac511240ed.glb",
+   "bytes": 128836,
+   "sha256": "26ac511240eda539c9aaf2150da2a95ce2c264329ab81ce1461878bd1c86ec53"
   },
   "assets/props/trap/trap.glb": {
    "path": "props/trap/trap.690a99fef8c5.glb",
