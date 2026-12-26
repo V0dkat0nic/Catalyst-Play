@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-def2d28",
- "commit": "def2d2812bf8f35e73e5492df13db3935e24f22d",
+ "version": "2026.12.26-d358965",
+ "commit": "d3589657437b7f61674c7020f2616fa0c39809d0",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -1158,6 +1158,27 @@
     "assets/audio/sfx/wind_02.ogg"
    ]
   },
+  "icon/rain": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/rain.png"
+   ]
+  },
+  "icon/gust": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/gust.png"
+   ]
+  },
+  "icon/interact": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/interact.png"
+   ]
+  },
   "object/door_frame": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "model",
@@ -2222,159 +2243,159 @@
    "sha256": "0aa803ea0c2e50a8aa158ec4417401e21475dd54a6abb56d0f92cf044a8468ad"
   },
   "assets/icons/warrior.png": {
-   "path": "icons/warrior.81239258b3d6.png",
-   "bytes": 329,
-   "sha256": "81239258b3d6e6b84dacd11ff2be80599e2f8f9c9c54e333b69353418eee8ca1"
+   "path": "icons/warrior.5f796911b4ad.png",
+   "bytes": 8292,
+   "sha256": "5f796911b4add816caef81908ed13235de9b620916256fca976559a109d88af3"
   },
   "assets/icons/wizard.png": {
-   "path": "icons/wizard.8760984008a6.png",
-   "bytes": 324,
-   "sha256": "8760984008a6c61ff96d920b6d4871cbe195ba0042e2bb3303fa693fd859ee38"
+   "path": "icons/wizard.dcb71e0e09c3.png",
+   "bytes": 6538,
+   "sha256": "dcb71e0e09c383b415245c59643cfc17cb8aaa9216c409c5e0caa8169f689a38"
   },
   "assets/icons/ranger.png": {
-   "path": "icons/ranger.8ed5b8a52e9a.png",
-   "bytes": 435,
-   "sha256": "8ed5b8a52e9a3a507becea93d7547b7a39df45c1de7362e560c483a18bcefaa8"
+   "path": "icons/ranger.1cf0955dd48a.png",
+   "bytes": 5834,
+   "sha256": "1cf0955dd48af58e47a18ecacb9c2631a9df13ef3348991f792cac7c8ce809d3"
   },
   "assets/icons/rogue.png": {
-   "path": "icons/rogue.102f3aeaafa3.png",
-   "bytes": 345,
-   "sha256": "102f3aeaafa32009ef503e6d8745f0cc527f336a12221c8527ef3760555e3732"
+   "path": "icons/rogue.2131f10528e2.png",
+   "bytes": 6207,
+   "sha256": "2131f10528e2523d1d36bdf21db18dd864aa49bba76e796b61126fc018bdef35"
   },
   "assets/icons/strike.png": {
-   "path": "icons/strike.05171fbfe43a.png",
-   "bytes": 340,
-   "sha256": "05171fbfe43ac99ac5a49b700b796b9e262f34ec44582f8b7995b9f4a0442274"
+   "path": "icons/strike.d977e47187f2.png",
+   "bytes": 6205,
+   "sha256": "d977e47187f25f32dd8926a306889f4e7365dac3660519c8bb3c000cc88b5eab"
   },
   "assets/icons/bash.png": {
-   "path": "icons/bash.1ca570802d2f.png",
-   "bytes": 385,
-   "sha256": "1ca570802d2f0e29a3738af4820103ca38e82cb601e930f1fd9a56ed9ddec2a7"
+   "path": "icons/bash.dace3345ec00.png",
+   "bytes": 7285,
+   "sha256": "dace3345ec003f938212e090c4abeaaa6fcfab87359cf73ba6660f81479484fd"
   },
   "assets/icons/taunt.png": {
-   "path": "icons/taunt.f00afc102f34.png",
-   "bytes": 289,
-   "sha256": "f00afc102f342569dbe7a7cdf6b9e98b526104d5bf95346a6332762f2c477340"
+   "path": "icons/taunt.6637b36a23ca.png",
+   "bytes": 7159,
+   "sha256": "6637b36a23ca8b9be697ebe299d21566b6f9fa073495430f522b724d74e4e4fc"
   },
   "assets/icons/sweep.png": {
-   "path": "icons/sweep.cd168a0b3195.png",
-   "bytes": 472,
-   "sha256": "cd168a0b31956d4dbd3a20a814f23698b46449259473ac23169d296a5942b32a"
+   "path": "icons/sweep.d066fdbf272c.png",
+   "bytes": 6173,
+   "sha256": "d066fdbf272c880d8a3ec3bc373d8318f3cc42a4defaba70474892110f539f96"
   },
   "assets/icons/shove.png": {
-   "path": "icons/shove.421aa5beb2e3.png",
-   "bytes": 304,
-   "sha256": "421aa5beb2e3bba96ab05f364a7be3540610e34d7cbfecd2409dc2fc890a0e34"
+   "path": "icons/shove.cb7e4a0dc875.png",
+   "bytes": 4094,
+   "sha256": "cb7e4a0dc875a1a4947184e3076220ddbfdc657e5a5a3a5c5af47d626802b00f"
   },
   "assets/icons/pull.png": {
-   "path": "icons/pull.ea5d435ed5f7.png",
-   "bytes": 293,
-   "sha256": "ea5d435ed5f7c19ffb11c4ad19a9b784e8c6ebcf3d7937c55ec47d55b3bb8085"
+   "path": "icons/pull.e1d219f5b053.png",
+   "bytes": 4896,
+   "sha256": "e1d219f5b053e85d4b7d828f5dc8e2c9b6f13571fe632812c03281cef32e6261"
   },
   "assets/icons/shield_wall.png": {
-   "path": "icons/shield_wall.65f655483a92.png",
-   "bytes": 354,
-   "sha256": "65f655483a92068150de97abcc0e6073b903270472896880b23516256b09fe92"
+   "path": "icons/shield_wall.0280cf667b54.png",
+   "bytes": 7500,
+   "sha256": "0280cf667b5404b7bf41c448efc2ff0524109276d21e17355fe0a03ee7724031"
   },
   "assets/icons/fireball.png": {
-   "path": "icons/fireball.bbbdb81d9411.png",
-   "bytes": 383,
-   "sha256": "bbbdb81d94116c18e9cfa12a6c369e43709254405993d20dede17a1164d247e8"
+   "path": "icons/fireball.85c81ba73068.png",
+   "bytes": 7735,
+   "sha256": "85c81ba7306806bb0231bc18adb55ab7b1533dc0aeca23c86ea9a75581267205"
   },
   "assets/icons/lightning.png": {
-   "path": "icons/lightning.9e98f9b99410.png",
-   "bytes": 301,
-   "sha256": "9e98f9b9941066557846d9dfeb6394f73ccebb5565af994fb2032f07994924b4"
+   "path": "icons/lightning.5a8c4e2d951d.png",
+   "bytes": 4790,
+   "sha256": "5a8c4e2d951dbc5783a4f2d7c65561eb5a0e596618562d319b20f501cdfc414c"
   },
   "assets/icons/frost.png": {
-   "path": "icons/frost.9a33a9cf161a.png",
-   "bytes": 379,
-   "sha256": "9a33a9cf161a41ef124ba33771770de03f8a1be5c9487fa9141dae0a17403fe0"
+   "path": "icons/frost.ac43a7f2a923.png",
+   "bytes": 9512,
+   "sha256": "ac43a7f2a923edd477edb32cc66f08a2c06c628b731ee7d65b2d0ceb376d3002"
   },
   "assets/icons/teleport.png": {
-   "path": "icons/teleport.05cd48bbd55e.png",
-   "bytes": 365,
-   "sha256": "05cd48bbd55eff4780a45f59fc683eb60fed4359a33acc0ab1862088032b8d69"
+   "path": "icons/teleport.d33953fedda7.png",
+   "bytes": 7858,
+   "sha256": "d33953fedda7a3d950325a7ea59643e2a11ee88d7ab44a520293cacafacb1f8d"
   },
   "assets/icons/bolt.png": {
-   "path": "icons/bolt.1314245b1280.png",
-   "bytes": 404,
-   "sha256": "1314245b12802c950fcc5bb5052bb37f016b1cecfc9ca248726d0748407affb9"
+   "path": "icons/bolt.85601377d023.png",
+   "bytes": 6272,
+   "sha256": "85601377d0231ed175aeaf33f6a7a2e78a24c62f6677c69d174a07c05da00ce3"
   },
   "assets/icons/arrow.png": {
-   "path": "icons/arrow.d5cb69b4161a.png",
-   "bytes": 342,
-   "sha256": "d5cb69b4161a34de4e340e81265c63c5eac3df9d12485dbd1ecb9d47063aa6ca"
+   "path": "icons/arrow.17a7567a1c5f.png",
+   "bytes": 3506,
+   "sha256": "17a7567a1c5f5fce89533738073fe65e84fe0a49b94403b93231114cb0975b1a"
   },
   "assets/icons/volley.png": {
-   "path": "icons/volley.3ca01153d74a.png",
-   "bytes": 371,
-   "sha256": "3ca01153d74a28f624a1a46f92ed482e4e1e5d9580ce6fc999943bbb094f56ad"
+   "path": "icons/volley.c1b19c760859.png",
+   "bytes": 6879,
+   "sha256": "c1b19c76085968d4a2b277870baa1e78dc1fbab31663a143d8d008f8dd97e0f8"
   },
   "assets/icons/mark.png": {
-   "path": "icons/mark.c47362645971.png",
-   "bytes": 400,
-   "sha256": "c4736264597155be13da774d4176584a60ae3c201b558075eb251181fe31d254"
+   "path": "icons/mark.14bafc05b9da.png",
+   "bytes": 6739,
+   "sha256": "14bafc05b9daa8be8ac64302606775e4b5ffdfde8fa88ca3528c3da156db65cf"
   },
   "assets/icons/scout.png": {
-   "path": "icons/scout.ed4d4fe8ecf2.png",
-   "bytes": 310,
-   "sha256": "ed4d4fe8ecf24b094be731dfc410f8c5a4b9275af70aa884dda4c6f60782a754"
+   "path": "icons/scout.bcee35dccf95.png",
+   "bytes": 5878,
+   "sha256": "bcee35dccf956ce496a1d8e60acac12d46549e7c8f5449c77f2e680fb72a4665"
   },
   "assets/icons/fire_arrow.png": {
-   "path": "icons/fire_arrow.93f66d6e8bb3.png",
-   "bytes": 453,
-   "sha256": "93f66d6e8bb38a313c60e77dcdfe4c061980b62eb0105eabb2c3d637b56472c9"
+   "path": "icons/fire_arrow.8edc162bfe49.png",
+   "bytes": 5769,
+   "sha256": "8edc162bfe49aef26e23a6670d8661c4a5bea26e706458359c6b4bc4c6b0d3d6"
   },
   "assets/icons/frost_arrow.png": {
-   "path": "icons/frost_arrow.126fce72f4e9.png",
-   "bytes": 422,
-   "sha256": "126fce72f4e98bef2f3dbc2266517c7ff244e00e701f7fb7f234fe86b94d2be6"
+   "path": "icons/frost_arrow.3b6d61f18521.png",
+   "bytes": 6702,
+   "sha256": "3b6d61f185218af64041ef14edc6c50ba07c6b2f6e993fe2df381572dedf6e3e"
   },
   "assets/icons/backstab.png": {
-   "path": "icons/backstab.2791eb8e8bc7.png",
-   "bytes": 462,
-   "sha256": "2791eb8e8bc759107f86bdaa57936a4a04ed7cffb761e9809224d2c58b3fe2dd"
+   "path": "icons/backstab.6cf6e2fd0fac.png",
+   "bytes": 3491,
+   "sha256": "6cf6e2fd0fac65f1fb1113d85eebadd2c5961acfe8e967bbf85ada37e6fe1440"
   },
   "assets/icons/sneak.png": {
-   "path": "icons/sneak.8c04cca8e5ef.png",
-   "bytes": 298,
-   "sha256": "8c04cca8e5ef2f1f6de31f62e04e1c0ad08c9e8f53331575fdce55b82fd5aa3a"
+   "path": "icons/sneak.4d63ccf25d3c.png",
+   "bytes": 5919,
+   "sha256": "4d63ccf25d3c88a5e2244f599b36a2bf3e423eea875b5bfa1d57c6712541916e"
   },
   "assets/icons/poison.png": {
-   "path": "icons/poison.20a978fcb697.png",
-   "bytes": 330,
-   "sha256": "20a978fcb697e757d5e4637a516c6f8da25fa78775be220569fd189e84d81453"
+   "path": "icons/poison.7a3a9c89bfa0.png",
+   "bytes": 6132,
+   "sha256": "7a3a9c89bfa0444e7866e6a754902b0251a71eb809b1912fa94969b5a92c4948"
   },
   "assets/icons/unlock.png": {
-   "path": "icons/unlock.fd3b991dd5e5.png",
-   "bytes": 313,
-   "sha256": "fd3b991dd5e5313e9238e1d5cce625f9e5746ec86d3678ba106f16189dcde112"
+   "path": "icons/unlock.137f346b1de7.png",
+   "bytes": 5083,
+   "sha256": "137f346b1de7ae1e9650091c11aee5c4c55a45558dbe31168c7fa0b01917db8d"
   },
   "assets/icons/throw_oil.png": {
-   "path": "icons/throw_oil.2a98fc586b37.png",
-   "bytes": 360,
-   "sha256": "2a98fc586b37645bab48b528741442cc70fd6b54da94dbc49e25d6bd47e10f7a"
+   "path": "icons/throw_oil.8ff73a72bab9.png",
+   "bytes": 5626,
+   "sha256": "8ff73a72bab9ae67274e9688b37d9585d03de6574f330b651ff1682ff51a3579"
   },
   "assets/icons/venom_flask.png": {
-   "path": "icons/venom_flask.02947a6a7b28.png",
-   "bytes": 391,
-   "sha256": "02947a6a7b28842f907866f7657a278a45ed1798cdf96b51c755cefb270ad6ca"
+   "path": "icons/venom_flask.bc68bf04cb0c.png",
+   "bytes": 6908,
+   "sha256": "bc68bf04cb0c81d2567c8d5845ed664ff0a741028788d5c28f27008884a055bf"
   },
   "assets/icons/move.png": {
-   "path": "icons/move.ae154d3bbec0.png",
-   "bytes": 289,
-   "sha256": "ae154d3bbec03cf5cf438a68b066cdcc86f60a7206cf8764b3344923419c941f"
+   "path": "icons/move.7b0a9656f79b.png",
+   "bytes": 4945,
+   "sha256": "7b0a9656f79b6344615f3fd5510e68491ffe4ecafcc9e439d14ed7f0547fde2e"
   },
   "assets/icons/rest.png": {
-   "path": "icons/rest.99a6df86e8fb.png",
-   "bytes": 427,
-   "sha256": "99a6df86e8fb2ee9a50dd89e48170b28733873dd65cf4fcb0687f00a765c0a56"
+   "path": "icons/rest.536260695b5d.png",
+   "bytes": 8133,
+   "sha256": "536260695b5d169423c948eefbf49847ea73d9cb2d7885a012e697cc7184c8c5"
   },
   "assets/icons/delay.png": {
-   "path": "icons/delay.34efdb60a080.png",
-   "bytes": 318,
-   "sha256": "34efdb60a080df2ab37c2cd7ff7d7fb97de58481b08445cbfe1d10c39df9c6be"
+   "path": "icons/delay.9fb5e5906e7b.png",
+   "bytes": 6396,
+   "sha256": "9fb5e5906e7b7eb7d4ba870a2452235a13fb734d4191ad4fbef57b3f9ebc6584"
   },
   "assets/materials/dungeon_surfaces/shards_01.png": {
    "path": "materials/dungeon_surfaces/shards_01.51d911f3ed28.png",
@@ -2625,6 +2646,21 @@
    "path": "audio/sfx/wind_02.0f9708711f28.ogg",
    "bytes": 13967,
    "sha256": "0f9708711f282d6c47189edcf6d94176b963add44f193ddb893618e0d0b2da95"
+  },
+  "assets/icons/rain.png": {
+   "path": "icons/rain.624df8e31a09.png",
+   "bytes": 6420,
+   "sha256": "624df8e31a09c2673ed073b96856da48a0d35587f40b68314e1499baa5f04cb4"
+  },
+  "assets/icons/gust.png": {
+   "path": "icons/gust.39075eeabcb7.png",
+   "bytes": 5465,
+   "sha256": "39075eeabcb7707baf748d54d435956b28bb42946d627987f8e53b4d868c6c2d"
+  },
+  "assets/icons/interact.png": {
+   "path": "icons/interact.7a9c7e7dcb61.png",
+   "bytes": 7041,
+   "sha256": "7a9c7e7dcb611ec1bce45d9bb24cc9cf2c74ce03c4ed58c1a7a82c406c16e8a5"
   },
   "assets/architecture/door_frame/door_frame.glb": {
    "path": "architecture/door_frame/door_frame.dc5c6a5f66a8.glb",
