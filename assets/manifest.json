@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-01b4ddc",
- "commit": "01b4ddc3c43a86039fbeb054218a69de69f71f34",
+ "version": "2026.12.26-a579fc9",
+ "commit": "a579fc9ae40385b66ca71bf3776e6017c777d619",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -355,27 +355,27 @@
   "impact/fireball": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 44,
+   "pixelated": false,
+   "capacity": 30,
    "rate": 14,
    "lifetime": [
     0.45,
     0.95
    ],
    "size": [
-    0.09,
-    0.24
+    0.11,
+    0.3
    ],
    "speed": [
-    0.8,
-    2.4
+    0.5,
+    1.8
    ],
-   "gravity": -1.2,
-   "spread": 0.34,
+   "gravity": -0.6,
+   "spread": 0.32,
    "height": 0.2,
    "colors": [
-    "#ffe080",
-    "#ff3000"
+    "#d8823c",
+    "#4a0c04"
    ],
    "blend": "add",
    "files": [
@@ -385,27 +385,27 @@
   "impact/lightning": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 30,
+   "pixelated": false,
+   "capacity": 14,
    "rate": 14,
    "lifetime": [
-    0.14,
-    0.34
+    0.1,
+    0.32
    ],
    "size": [
     0.14,
-    0.32
+    0.55
    ],
    "speed": [
-    1,
-    3
+    0.6,
+    2.2
    ],
    "gravity": 0,
-   "spread": 0.34,
+   "spread": 0.3,
    "height": 0.2,
    "colors": [
-    "#f0fbff",
-    "#3f7cff"
+    "#cfe4ff",
+    "#1c2f78"
    ],
    "blend": "add",
    "files": [
@@ -415,27 +415,27 @@
   "impact/frost": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 26,
+   "pixelated": false,
+   "capacity": 30,
    "rate": 14,
    "lifetime": [
     0.35,
-    0.7
+    0.75
    ],
    "size": [
-    0.1,
-    0.24
+    0.07,
+    0.22
    ],
    "speed": [
-    1,
-    2.2
+    0.7,
+    1.9
    ],
    "gravity": -4.5,
    "spread": 0.3,
    "height": 0.2,
    "colors": [
-    "#eefcff",
-    "#3f9fd0"
+    "#cfe6ee",
+    "#2a4a60"
    ],
    "blend": "add",
    "files": [
@@ -445,27 +445,27 @@
   "impact/bolt": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 24,
+   "pixelated": false,
+   "capacity": 26,
    "rate": 14,
    "lifetime": [
     0.3,
-    0.6
+    0.65
    ],
    "size": [
-    0.1,
-    0.22
+    0.07,
+    0.2
    ],
    "speed": [
-    0.7,
-    1.8
+    0.5,
+    1.6
    ],
-   "gravity": 0.6,
-   "spread": 0.28,
+   "gravity": 0.5,
+   "spread": 0.26,
    "height": 0.2,
    "colors": [
-    "#ecd2ff",
-    "#6a28d8"
+    "#c9a8e8",
+    "#2c1260"
    ],
    "blend": "add",
    "files": [
@@ -475,27 +475,27 @@
   "impact/arrow": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 14,
+   "pixelated": false,
+   "capacity": 18,
    "rate": 14,
    "lifetime": [
     0.3,
     0.55
    ],
    "size": [
-    0.09,
-    0.18
+    0.14,
+    0.3
    ],
    "speed": [
     1,
-    2
+    2.2
    ],
-   "gravity": -6,
-   "spread": 0.2,
+   "gravity": -7,
+   "spread": 0.18,
    "height": 0.2,
    "colors": [
-    "#d6b88a",
-    "#5c4028"
+    "#e0c496",
+    "#6a4c30"
    ],
    "blend": "alpha",
    "files": [
@@ -505,27 +505,27 @@
   "impact/volley": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 18,
+   "pixelated": false,
+   "capacity": 30,
    "rate": 14,
    "lifetime": [
     0.35,
-    0.65
+    0.7
    ],
    "size": [
     0.09,
-    0.2
+    0.24
    ],
    "speed": [
-    1,
-    2.2
+    0.8,
+    2
    ],
-   "gravity": -6,
-   "spread": 0.4,
+   "gravity": -5,
+   "spread": 0.45,
    "height": 0.2,
    "colors": [
-    "#cdb084",
-    "#4e3824"
+    "#c8ae84",
+    "#4a3a28"
    ],
    "blend": "alpha",
    "files": [
@@ -535,27 +535,27 @@
   "impact/fire_arrow": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 26,
+   "pixelated": false,
+   "capacity": 56,
    "rate": 14,
    "lifetime": [
-    0.3,
-    0.65
+    0.25,
+    0.7
    ],
    "size": [
-    0.08,
-    0.18
+    0.035,
+    0.12
    ],
    "speed": [
-    0.8,
-    2
+    0.7,
+    2.2
    ],
-   "gravity": -2.5,
+   "gravity": -1.5,
    "spread": 0.22,
    "height": 0.2,
    "colors": [
-    "#ffd060",
-    "#d82800"
+    "#ffc070",
+    "#7a1a04"
    ],
    "blend": "add",
    "files": [
@@ -565,27 +565,27 @@
   "impact/frost_arrow": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 18,
+   "pixelated": false,
+   "capacity": 22,
    "rate": 14,
    "lifetime": [
     0.3,
-    0.6
+    0.65
    ],
    "size": [
-    0.08,
-    0.18
+    0.07,
+    0.2
    ],
    "speed": [
-    1,
-    2
+    0.8,
+    1.8
    ],
-   "gravity": -5,
+   "gravity": -3.5,
    "spread": 0.2,
    "height": 0.2,
    "colors": [
-    "#e4f8ff",
-    "#3088c0"
+    "#d8eef4",
+    "#284c68"
    ],
    "blend": "add",
    "files": [
@@ -595,27 +595,27 @@
   "impact/backstab": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
+   "pixelated": false,
    "capacity": 14,
    "rate": 14,
    "lifetime": [
-    0.14,
+    0.12,
     0.3
    ],
    "size": [
-    0.14,
-    0.3
+    0.18,
+    0.44
    ],
    "speed": [
-    1.4,
-    3
+    1.2,
+    2.8
    ],
    "gravity": -3,
-   "spread": 0.18,
+   "spread": 0.16,
    "height": 0.2,
    "colors": [
-    "#ffffff",
-    "#d01830"
+    "#d8b4aa",
+    "#5a0a10"
    ],
    "blend": "add",
    "files": [
@@ -625,27 +625,27 @@
   "impact/poison": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
    "type": "effect",
-   "pixelated": true,
-   "capacity": 22,
+   "pixelated": false,
+   "capacity": 24,
    "rate": 14,
    "lifetime": [
-    0.4,
-    0.75
+    0.5,
+    1
    ],
    "size": [
-    0.09,
-    0.19
+    0.12,
+    0.34
    ],
    "speed": [
-    0.8,
-    1.8
+    0.2,
+    0.8
    ],
-   "gravity": -5.5,
+   "gravity": 0.3,
    "spread": 0.26,
    "height": 0.2,
    "colors": [
-    "#c4ff5a",
-    "#2e6a18"
+    "#8a9a50",
+    "#27361a"
    ],
    "blend": "alpha",
    "files": [
@@ -2060,54 +2060,54 @@
    "sha256": "30607659dad629153a552c328c1a4bcb3dd973e6c7dc31c40ebaa5283efb7e77"
   },
   "assets/effects/impacts/fireball.png": {
-   "path": "effects/impacts/fireball.5661b9359842.png",
-   "bytes": 192,
-   "sha256": "5661b93598426e7d882f22769eca71a2525f4d205bd640a67fc4344d897c2e14"
+   "path": "effects/impacts/fireball.ea55d75e1ad0.png",
+   "bytes": 8504,
+   "sha256": "ea55d75e1ad05e55ddbf13caff306c1a39c2fb46e81b0ccc160e625614100291"
   },
   "assets/effects/impacts/lightning.png": {
-   "path": "effects/impacts/lightning.937c30539401.png",
-   "bytes": 177,
-   "sha256": "937c30539401781cf2d7c21cd090cae8cf0811d125706be9205c0521bbecca1d"
+   "path": "effects/impacts/lightning.d28e1092746a.png",
+   "bytes": 7547,
+   "sha256": "d28e1092746a164cc167b46a4719cddc1f1e0b4fd8e22620b23ff5270148ae9b"
   },
   "assets/effects/impacts/frost.png": {
-   "path": "effects/impacts/frost.ec04f073cb39.png",
-   "bytes": 187,
-   "sha256": "ec04f073cb391ce8d19399c926fc9401cc88e473e2afaffc4312b2fc11fade38"
+   "path": "effects/impacts/frost.95991c1d9811.png",
+   "bytes": 7143,
+   "sha256": "95991c1d9811b4449d5c653a375cfe467aebcc576ccff051c29a95720b233421"
   },
   "assets/effects/impacts/bolt.png": {
-   "path": "effects/impacts/bolt.a18da5202567.png",
-   "bytes": 202,
-   "sha256": "a18da5202567e7e5f6b513fd3369a9056236e0d413ca11898f8af304233f4335"
+   "path": "effects/impacts/bolt.45ef6e0e6367.png",
+   "bytes": 7569,
+   "sha256": "45ef6e0e6367e3c5c56bbdc2d3fb66685d135c9736cc687a52b114600abad448"
   },
   "assets/effects/impacts/arrow.png": {
-   "path": "effects/impacts/arrow.5fa7506c29e9.png",
-   "bytes": 186,
-   "sha256": "5fa7506c29e9c1e41bebed41d013011905b298c2ca75f3cabda739262aa20a6e"
+   "path": "effects/impacts/arrow.7991ae0d82d0.png",
+   "bytes": 6915,
+   "sha256": "7991ae0d82d087f8600b1da684ec683287890eab91ad787b099192fd6abce185"
   },
   "assets/effects/impacts/volley.png": {
-   "path": "effects/impacts/volley.5fa7506c29e9.png",
-   "bytes": 186,
-   "sha256": "5fa7506c29e9c1e41bebed41d013011905b298c2ca75f3cabda739262aa20a6e"
+   "path": "effects/impacts/volley.99e388aec9ea.png",
+   "bytes": 8748,
+   "sha256": "99e388aec9ea406142c755c15ed381041534918ea734898cb4b2bd81abb40a90"
   },
   "assets/effects/impacts/fire_arrow.png": {
-   "path": "effects/impacts/fire_arrow.5661b9359842.png",
-   "bytes": 192,
-   "sha256": "5661b93598426e7d882f22769eca71a2525f4d205bd640a67fc4344d897c2e14"
+   "path": "effects/impacts/fire_arrow.338bbb997e32.png",
+   "bytes": 7253,
+   "sha256": "338bbb997e3264b3de58b2196beec6d5cb103cf47c53099ff471cd7075c00ae1"
   },
   "assets/effects/impacts/frost_arrow.png": {
-   "path": "effects/impacts/frost_arrow.ec04f073cb39.png",
-   "bytes": 187,
-   "sha256": "ec04f073cb391ce8d19399c926fc9401cc88e473e2afaffc4312b2fc11fade38"
+   "path": "effects/impacts/frost_arrow.4f533566ec77.png",
+   "bytes": 7386,
+   "sha256": "4f533566ec777b7e773bafe06f4e32cc7a953ff59a4ba43ae61becccfa640f87"
   },
   "assets/effects/impacts/backstab.png": {
-   "path": "effects/impacts/backstab.1e6d8abe0146.png",
-   "bytes": 194,
-   "sha256": "1e6d8abe0146493872f696d2e48a54f6c7312f3688696032fe9b9b6131d5dd58"
+   "path": "effects/impacts/backstab.efb6ca55097f.png",
+   "bytes": 6867,
+   "sha256": "efb6ca55097f5f7af6eacafee310a4713312744ff5b9f579997b7ca35b0b8227"
   },
   "assets/effects/impacts/poison.png": {
-   "path": "effects/impacts/poison.da150fa7a48f.png",
-   "bytes": 179,
-   "sha256": "da150fa7a48f2b871210ec97dda89399dc93cc8b0074bb5b0627f3e27588775f"
+   "path": "effects/impacts/poison.0aa803ea0c2e.png",
+   "bytes": 9011,
+   "sha256": "0aa803ea0c2e50a8aa158ec4417401e21475dd54a6abb56d0f92cf044a8468ad"
   },
   "assets/icons/warrior.png": {
    "path": "icons/warrior.81239258b3d6.png",
