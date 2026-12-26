@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": "2026.12.26-a739999",
- "commit": "a739999086c399359f7d3b60d3523bd33e51e153",
+ "version": "2026.12.26-6c2a1fc",
+ "commit": "6c2a1fc9b8d877068d4c9850e69ed9720fe923e6",
  "assets": {
   "surface/stone": {
    "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
@@ -650,6 +650,223 @@
    "blend": "alpha",
    "files": [
     "assets/effects/impacts/poison.png"
+   ]
+  },
+  "icon/warrior": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/warrior.png"
+   ]
+  },
+  "icon/wizard": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/wizard.png"
+   ]
+  },
+  "icon/ranger": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/ranger.png"
+   ]
+  },
+  "icon/rogue": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/rogue.png"
+   ]
+  },
+  "icon/strike": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/strike.png"
+   ]
+  },
+  "icon/bash": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/bash.png"
+   ]
+  },
+  "icon/taunt": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/taunt.png"
+   ]
+  },
+  "icon/sweep": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/sweep.png"
+   ]
+  },
+  "icon/shove": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/shove.png"
+   ]
+  },
+  "icon/pull": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/pull.png"
+   ]
+  },
+  "icon/shield_wall": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/shield_wall.png"
+   ]
+  },
+  "icon/fireball": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/fireball.png"
+   ]
+  },
+  "icon/lightning": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/lightning.png"
+   ]
+  },
+  "icon/frost": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/frost.png"
+   ]
+  },
+  "icon/teleport": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/teleport.png"
+   ]
+  },
+  "icon/bolt": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/bolt.png"
+   ]
+  },
+  "icon/arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/arrow.png"
+   ]
+  },
+  "icon/volley": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/volley.png"
+   ]
+  },
+  "icon/mark": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/mark.png"
+   ]
+  },
+  "icon/scout": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/scout.png"
+   ]
+  },
+  "icon/fire_arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/fire_arrow.png"
+   ]
+  },
+  "icon/frost_arrow": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/frost_arrow.png"
+   ]
+  },
+  "icon/backstab": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/backstab.png"
+   ]
+  },
+  "icon/sneak": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/sneak.png"
+   ]
+  },
+  "icon/poison": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/poison.png"
+   ]
+  },
+  "icon/unlock": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/unlock.png"
+   ]
+  },
+  "icon/throw_oil": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/throw_oil.png"
+   ]
+  },
+  "icon/venom_flask": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/venom_flask.png"
+   ]
+  },
+  "icon/move": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/move.png"
+   ]
+  },
+  "icon/rest": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/rest.png"
+   ]
+  },
+  "icon/delay": {
+   "license": "Private project of MUCCHS and V0dkat0nic. All rights reserved.",
+   "type": "icon",
+   "files": [
+    "assets/icons/delay.png"
    ]
   },
   "unit/ranger": {
@@ -1430,6 +1647,161 @@
    "path": "effects/impacts/poison.da150fa7a48f.png",
    "bytes": 179,
    "sha256": "da150fa7a48f2b871210ec97dda89399dc93cc8b0074bb5b0627f3e27588775f"
+  },
+  "assets/icons/warrior.png": {
+   "path": "icons/warrior.81239258b3d6.png",
+   "bytes": 329,
+   "sha256": "81239258b3d6e6b84dacd11ff2be80599e2f8f9c9c54e333b69353418eee8ca1"
+  },
+  "assets/icons/wizard.png": {
+   "path": "icons/wizard.8760984008a6.png",
+   "bytes": 324,
+   "sha256": "8760984008a6c61ff96d920b6d4871cbe195ba0042e2bb3303fa693fd859ee38"
+  },
+  "assets/icons/ranger.png": {
+   "path": "icons/ranger.8ed5b8a52e9a.png",
+   "bytes": 435,
+   "sha256": "8ed5b8a52e9a3a507becea93d7547b7a39df45c1de7362e560c483a18bcefaa8"
+  },
+  "assets/icons/rogue.png": {
+   "path": "icons/rogue.102f3aeaafa3.png",
+   "bytes": 345,
+   "sha256": "102f3aeaafa32009ef503e6d8745f0cc527f336a12221c8527ef3760555e3732"
+  },
+  "assets/icons/strike.png": {
+   "path": "icons/strike.05171fbfe43a.png",
+   "bytes": 340,
+   "sha256": "05171fbfe43ac99ac5a49b700b796b9e262f34ec44582f8b7995b9f4a0442274"
+  },
+  "assets/icons/bash.png": {
+   "path": "icons/bash.1ca570802d2f.png",
+   "bytes": 385,
+   "sha256": "1ca570802d2f0e29a3738af4820103ca38e82cb601e930f1fd9a56ed9ddec2a7"
+  },
+  "assets/icons/taunt.png": {
+   "path": "icons/taunt.f00afc102f34.png",
+   "bytes": 289,
+   "sha256": "f00afc102f342569dbe7a7cdf6b9e98b526104d5bf95346a6332762f2c477340"
+  },
+  "assets/icons/sweep.png": {
+   "path": "icons/sweep.cd168a0b3195.png",
+   "bytes": 472,
+   "sha256": "cd168a0b31956d4dbd3a20a814f23698b46449259473ac23169d296a5942b32a"
+  },
+  "assets/icons/shove.png": {
+   "path": "icons/shove.421aa5beb2e3.png",
+   "bytes": 304,
+   "sha256": "421aa5beb2e3bba96ab05f364a7be3540610e34d7cbfecd2409dc2fc890a0e34"
+  },
+  "assets/icons/pull.png": {
+   "path": "icons/pull.ea5d435ed5f7.png",
+   "bytes": 293,
+   "sha256": "ea5d435ed5f7c19ffb11c4ad19a9b784e8c6ebcf3d7937c55ec47d55b3bb8085"
+  },
+  "assets/icons/shield_wall.png": {
+   "path": "icons/shield_wall.65f655483a92.png",
+   "bytes": 354,
+   "sha256": "65f655483a92068150de97abcc0e6073b903270472896880b23516256b09fe92"
+  },
+  "assets/icons/fireball.png": {
+   "path": "icons/fireball.bbbdb81d9411.png",
+   "bytes": 383,
+   "sha256": "bbbdb81d94116c18e9cfa12a6c369e43709254405993d20dede17a1164d247e8"
+  },
+  "assets/icons/lightning.png": {
+   "path": "icons/lightning.9e98f9b99410.png",
+   "bytes": 301,
+   "sha256": "9e98f9b9941066557846d9dfeb6394f73ccebb5565af994fb2032f07994924b4"
+  },
+  "assets/icons/frost.png": {
+   "path": "icons/frost.9a33a9cf161a.png",
+   "bytes": 379,
+   "sha256": "9a33a9cf161a41ef124ba33771770de03f8a1be5c9487fa9141dae0a17403fe0"
+  },
+  "assets/icons/teleport.png": {
+   "path": "icons/teleport.05cd48bbd55e.png",
+   "bytes": 365,
+   "sha256": "05cd48bbd55eff4780a45f59fc683eb60fed4359a33acc0ab1862088032b8d69"
+  },
+  "assets/icons/bolt.png": {
+   "path": "icons/bolt.1314245b1280.png",
+   "bytes": 404,
+   "sha256": "1314245b12802c950fcc5bb5052bb37f016b1cecfc9ca248726d0748407affb9"
+  },
+  "assets/icons/arrow.png": {
+   "path": "icons/arrow.d5cb69b4161a.png",
+   "bytes": 342,
+   "sha256": "d5cb69b4161a34de4e340e81265c63c5eac3df9d12485dbd1ecb9d47063aa6ca"
+  },
+  "assets/icons/volley.png": {
+   "path": "icons/volley.3ca01153d74a.png",
+   "bytes": 371,
+   "sha256": "3ca01153d74a28f624a1a46f92ed482e4e1e5d9580ce6fc999943bbb094f56ad"
+  },
+  "assets/icons/mark.png": {
+   "path": "icons/mark.c47362645971.png",
+   "bytes": 400,
+   "sha256": "c4736264597155be13da774d4176584a60ae3c201b558075eb251181fe31d254"
+  },
+  "assets/icons/scout.png": {
+   "path": "icons/scout.ed4d4fe8ecf2.png",
+   "bytes": 310,
+   "sha256": "ed4d4fe8ecf24b094be731dfc410f8c5a4b9275af70aa884dda4c6f60782a754"
+  },
+  "assets/icons/fire_arrow.png": {
+   "path": "icons/fire_arrow.93f66d6e8bb3.png",
+   "bytes": 453,
+   "sha256": "93f66d6e8bb38a313c60e77dcdfe4c061980b62eb0105eabb2c3d637b56472c9"
+  },
+  "assets/icons/frost_arrow.png": {
+   "path": "icons/frost_arrow.126fce72f4e9.png",
+   "bytes": 422,
+   "sha256": "126fce72f4e98bef2f3dbc2266517c7ff244e00e701f7fb7f234fe86b94d2be6"
+  },
+  "assets/icons/backstab.png": {
+   "path": "icons/backstab.2791eb8e8bc7.png",
+   "bytes": 462,
+   "sha256": "2791eb8e8bc759107f86bdaa57936a4a04ed7cffb761e9809224d2c58b3fe2dd"
+  },
+  "assets/icons/sneak.png": {
+   "path": "icons/sneak.8c04cca8e5ef.png",
+   "bytes": 298,
+   "sha256": "8c04cca8e5ef2f1f6de31f62e04e1c0ad08c9e8f53331575fdce55b82fd5aa3a"
+  },
+  "assets/icons/poison.png": {
+   "path": "icons/poison.20a978fcb697.png",
+   "bytes": 330,
+   "sha256": "20a978fcb697e757d5e4637a516c6f8da25fa78775be220569fd189e84d81453"
+  },
+  "assets/icons/unlock.png": {
+   "path": "icons/unlock.fd3b991dd5e5.png",
+   "bytes": 313,
+   "sha256": "fd3b991dd5e5313e9238e1d5cce625f9e5746ec86d3678ba106f16189dcde112"
+  },
+  "assets/icons/throw_oil.png": {
+   "path": "icons/throw_oil.2a98fc586b37.png",
+   "bytes": 360,
+   "sha256": "2a98fc586b37645bab48b528741442cc70fd6b54da94dbc49e25d6bd47e10f7a"
+  },
+  "assets/icons/venom_flask.png": {
+   "path": "icons/venom_flask.02947a6a7b28.png",
+   "bytes": 391,
+   "sha256": "02947a6a7b28842f907866f7657a278a45ed1798cdf96b51c755cefb270ad6ca"
+  },
+  "assets/icons/move.png": {
+   "path": "icons/move.ae154d3bbec0.png",
+   "bytes": 289,
+   "sha256": "ae154d3bbec03cf5cf438a68b066cdcc86f60a7206cf8764b3344923419c941f"
+  },
+  "assets/icons/rest.png": {
+   "path": "icons/rest.99a6df86e8fb.png",
+   "bytes": 427,
+   "sha256": "99a6df86e8fb2ee9a50dd89e48170b28733873dd65cf4fcb0687f00a765c0a56"
+  },
+  "assets/icons/delay.png": {
+   "path": "icons/delay.34efdb60a080.png",
+   "bytes": 318,
+   "sha256": "34efdb60a080df2ab37c2cd7ff7d7fb97de58481b08445cbfe1d10c39df9c6be"
   },
   "assets/characters/ranger/ranger.glb": {
    "path": "characters/ranger/ranger.e5746bb8a0c2.glb",
